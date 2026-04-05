@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase, site } from '../config';
+
+const meta = {
+  title: 'Assist Plus IPTV: o que é e quando a Arplay recomenda',
+  description:
+    'Assist Plus é um player IPTV usado em Android e TV Box. Entenda requisitos, instalação genérica e suporte Arplay para login e estabilidade.',
+  keywords: `${keywordsBase}, Assist Plus IPTV, player IPTV Android, TV Box IPTV`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/assist-plus" keywords={meta.keywords}>
+  <article class="section-padding container-custom max-w-3xl">
+    <header class="mb-10 pt-8">
+      <h1 class="mb-4 text-3xl font-bold md:text-4xl">Assist Plus e streaming IPTV</h1>
+      <p class="text-lg text-muted-foreground">
+        <strong>Assist Plus</strong> aparece em buscas de quem usa TV Box ou smartphone Android com listas compatíveis. É
+        um reprodutor de terceiros; a Arplay apenas orienta quando for a opção mais estável para o seu aparelho após o
+        teste.
+      </p>
+    </header>
+
+    <div class="space-y-8 text-muted-foreground">
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Compatibilidade</h2>
+        <p>
+          Foco em Android. Verifique se o fabricante do box permite sideload ou se o app está na loja integrada. TVs com
+          sistema fechado podem precisar de outro player — compare com{' '}
+          <a href="/iptv-smarters-pro" class="text-primary">Smarters Pro</a> ou{' '}
+          <a href="/iptv-xciptv" class="text-primary">XCIPTV</a>.
+        </p>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Configuração resumida</h2>
+        <ul class="list-inside list-disc space-y-2">
+          <li>Baixar versão indicada pelo suporte.</li>
+          <li>Inserir dados fornecidos pela Arplay (URL / usuário / senha ou método equivalente).</li>
+          <li>Atualizar lista e testar canal ao vivo.</li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Segurança</h2>
+        <p>
+          Não instale pacotes de sites desconhecidos. Golpes usam nomes parecidos para roubar login. Confirme sempre
+          pelo WhatsApp oficial do site {site.url.replace('https://', '')}.
+        </p>
+      </section>
+    </div>
+
+    <div class="mt-12 flex flex-wrap gap-4">
+      <a href="/teste-iptv" class="btn-gold">Começar teste Arplay</a>
+      <a href="/configurar-iptv-smart-tv" class="btn-outline-light">Guia Smart TV</a>
+    </div>
+  </article>
+</BaseLayout>

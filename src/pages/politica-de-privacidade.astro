@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site, keywordsBase } from '../config';
+
+const meta = {
+  title: 'Política de privacidade Arplay',
+  description:
+    'Como o site Arplay trata dados de navegação, cookies essenciais e conversas no WhatsApp. Transparência para SEO de confiança (E-E-A-T).',
+  keywords: `${keywordsBase}, privacidade streaming, LGPD site`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/politica-de-privacidade" keywords={meta.keywords}>
+  <article class="section-padding container-custom prose prose-invert max-w-3xl prose-headings:text-foreground prose-p:text-muted-foreground prose-a:text-primary">
+    <h1>Política de privacidade</h1>
+    <p>
+      O domínio <strong>{site.url.replace('https://', '')}</strong> (“Arplay”) usa esta página para explicar, em
+      linguagem acessível, quais dados podem ser tratados quando você navega ou fala com o time pelo WhatsApp.
+    </p>
+    <h2>Dados de navegação</h2>
+    <p>
+      Como qualquer site estático moderno, podemos registrar estatísticas agregadas (por exemplo, páginas mais
+      visitadas) via provedor de hospedagem ou analytics compatível com LGPD. Não vendemos perfis individuais a
+      terceiros.
+    </p>
+    <h2>WhatsApp</h2>
+    <p>
+      Mensagens enviadas voluntariamente servem para trial, suporte e cobrança. Guarde prints importantes e utilize
+      somente os botões oficiais deste site para evitar phishing.
+    </p>
+    <h2>Seus direitos</h2>
+    <p>
+      Você pode solicitar esclarecimentos ou correções falando com o mesmo canal de atendimento. Para assuntos legais
+      formais, indique na mensagem “Privacidade / LGPD”.
+    </p>
+    <p>
+      <a href="/contato">Falar com a Arplay</a> · <a href="/termos-de-uso">Termos de uso</a>
+    </p>
+  </article>
+</BaseLayout>

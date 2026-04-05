@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase, site } from '../config';
+
+const meta = {
+  title: 'IPTV com XCIPTV Player: o que é e como a Arplay orienta o uso',
+  description:
+    'XCIPTV Player é um app de reprodução IPTV em Android TV e TV Box. Entenda compatibilidade, login Xtream Codes/M3U e por que a Arplay indica build oficial nas orientações.',
+  keywords: `${keywordsBase}, XCIPTV, IPTV player Android, Xtream Codes, M3U`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/iptv-xciptv" keywords={meta.keywords}>
+  <article class="section-padding container-custom max-w-3xl">
+    <header class="mb-10 pt-8">
+      <h1 class="mb-4 text-3xl font-bold md:text-4xl">XCIPTV Player e IPTV: guia Arplay</h1>
+      <p class="text-lg text-muted-foreground">
+        O <strong>XCIPTV Player</strong> é um reprodutor voltado a listas e painéis compatíveis com o ecossistema IPTV. A
+        Arplay não desenvolve o app; orientamos instalação e parâmetros quando ele é o mais adequado ao seu hardware.
+      </p>
+    </header>
+
+    <div class="space-y-8 text-muted-foreground">
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Onde costuma rodar</h2>
+        <p>
+          Android TV, TV Box, Fire TV (quando disponível na loja regional) e alguns sticks. Evite APKs fora da loja
+          oficial sem orientação — risco de malware e bloqueio por política do fabricante.
+        </p>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Fluxo típico de configuração</h2>
+        <ol class="list-inside list-decimal space-y-2">
+          <li>Instalar o app indicado pelo suporte Arplay.</li>
+          <li>Inserir URL do servidor, usuário e senha — dados enviados após trial ou assinatura.</li>
+          <li>Aguardar sincronização de canais e EPG (quando disponível).</li>
+          <li>Testar canal ao vivo e VOD para validar bitrate.</li>
+        </ol>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Problemas comuns</h2>
+        <p>
+          Login incorreto, relógio da TV desalinhado, cache cheio ou rede em 2,4 GHz congestionada. O time Arplay pede
+          prints da tela de erro para agilizar.
+        </p>
+      </section>
+    </div>
+
+    <div class="mt-12 flex flex-wrap gap-4">
+      <a href="/teste-iptv" class="btn-gold">Testar com a Arplay</a>
+      <a href="/configurar-iptv-smart-tv" class="btn-outline-light">Configurar na TV</a>
+    </div>
+  </article>
+</BaseLayout>

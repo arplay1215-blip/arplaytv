@@ -1,0 +1,265 @@
+{
+  "colors": {
+    "bg": [
+      "#111117",
+      "#ffbf00",
+      "#08080c",
+      "#1a1a23"
+    ],
+    "text": [
+      "#fffaeb",
+      "#08080c",
+      "#8f8fa3"
+    ],
+    "accent": [
+      "#fffaeb",
+      "#8f8fa3",
+      "#08080c"
+    ]
+  },
+  "fonts": [],
+  "sections": [
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "header"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "main",
+      "heading": "Teste IPTV Grátis"
+    },
+    {
+      "tag": "section",
+      "heading": "Teste IPTV Grátis"
+    },
+    {
+      "tag": "section",
+      "heading": "Como solicitar o Teste IPTV"
+    },
+    {
+      "tag": "section",
+      "heading": "Requisitos de Internet"
+    },
+    {
+      "tag": "section",
+      "heading": "Compatibilidade e Instalação"
+    },
+    {
+      "tag": "section",
+      "heading": "Problemas Comuns e Soluções"
+    },
+    {
+      "tag": "section",
+      "heading": "Dúvidas sobre o Teste IPTV"
+    },
+    {
+      "tag": "section",
+      "heading": "Pronto para testar?"
+    },
+    {
+      "tag": "footer",
+      "heading": "Pronto para experimentar o melhor IPTV?"
+    }
+  ],
+  "nav": [
+    "Arplay",
+    "Home",
+    "Teste IPTV",
+    "Planos",
+    "Conteúdos",
+    "Blog",
+    "FAQ",
+    "Contato",
+    "Teste IPTV Grátis"
+  ],
+  "buttons": [
+    "Teste IPTV Grátis",
+    "Solicitar Teste IPTV Grátis",
+    "Quanto tempo dura o Teste IPTV?",
+    "Preciso de cartão de crédito para o teste?",
+    "Como recebo os dados de acesso?",
+    "O teste tem todos os canais do plano?",
+    "Posso testar em mais de um dispositivo?",
+    "O que acontece quando o teste expira?",
+    "Qual aplicativo devo usar?",
+    "O IPTV funciona com internet lenta?"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Teste IPTV Grátis"
+    },
+    {
+      "tag": "h3",
+      "text": "O que você vai receber:"
+    },
+    {
+      "tag": "h2",
+      "text": "Como solicitar o Teste IPTV"
+    },
+    {
+      "tag": "h3",
+      "text": "Entre em Contato"
+    },
+    {
+      "tag": "h3",
+      "text": "Solicite o Teste"
+    },
+    {
+      "tag": "h3",
+      "text": "Receba os Dados"
+    },
+    {
+      "tag": "h3",
+      "text": "Configure e Assista"
+    },
+    {
+      "tag": "h2",
+      "text": "Requisitos de Internet"
+    },
+    {
+      "tag": "h3",
+      "text": "SD (480p)"
+    },
+    {
+      "tag": "h3",
+      "text": "HD (720p)"
+    },
+    {
+      "tag": "h3",
+      "text": "Full HD (1080p)"
+    },
+    {
+      "tag": "h3",
+      "text": "4K (2160p)"
+    },
+    {
+      "tag": "h2",
+      "text": "Compatibilidade e Instalação"
+    },
+    {
+      "tag": "h3",
+      "text": "Smart TV"
+    },
+    {
+      "tag": "h3",
+      "text": "TV Box / Fire Stick"
+    },
+    {
+      "tag": "h3",
+      "text": "Android"
+    },
+    {
+      "tag": "h3",
+      "text": "iPhone / iPad"
+    },
+    {
+      "tag": "h3",
+      "text": "Computador / Notebook"
+    },
+    {
+      "tag": "h2",
+      "text": "Problemas Comuns e Soluções"
+    },
+    {
+      "tag": "h3",
+      "text": "IPTV travando ou com buffer"
+    },
+    {
+      "tag": "h3",
+      "text": "Erro de login ou acesso negado"
+    },
+    {
+      "tag": "h3",
+      "text": "Aplicativo não abre ou fecha sozinho"
+    },
+    {
+      "tag": "h3",
+      "text": "Canais não carregam"
+    },
+    {
+      "tag": "h2",
+      "text": "Dúvidas sobre o Teste IPTV"
+    },
+    {
+      "tag": "h3",
+      "text": "Quanto tempo dura o Teste IPTV?"
+    },
+    {
+      "tag": "h3",
+      "text": "Preciso de cartão de crédito para o teste?"
+    },
+    {
+      "tag": "h3",
+      "text": "Como recebo os dados de acesso?"
+    },
+    {
+      "tag": "h3",
+      "text": "O teste tem todos os canais do plano?"
+    },
+    {
+      "tag": "h3",
+      "text": "Posso testar em mais de um dispositivo?"
+    },
+    {
+      "tag": "h3",
+      "text": "O que acontece quando o teste expira?"
+    },
+    {
+      "tag": "h3",
+      "text": "Qual aplicativo devo usar?"
+    },
+    {
+      "tag": "h3",
+      "text": "O IPTV funciona com internet lenta?"
+    },
+    {
+      "tag": "h3",
+      "text": "Posso usar Wi-Fi ou precisa de cabo?"
+    },
+    {
+      "tag": "h3",
+      "text": "O que fazer se o IPTV travar?"
+    },
+    {
+      "tag": "h2",
+      "text": "Pronto para testar?"
+    },
+    {
+      "tag": "h2",
+      "text": "Pronto para experimentar o melhor IPTV?"
+    },
+    {
+      "tag": "h3",
+      "text": "Navegação"
+    },
+    {
+      "tag": "h3",
+      "text": "Suporte"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "keyText": [
+    "Experimente nosso serviço IPTV antes de assinar. O teste é 100% gratuito, sem necessidade de cartão de crédito e sem compromisso. Avalie a qualidade, estabilidade e compatibilidade com seus dispositiv",
+    "Clique no botão do WhatsApp",
+    "Diga que quer testar o IPTV",
+    "Em minutos você terá acesso",
+    "Siga as instruções e aproveite",
+    "Verifique se sua conexão atende aos requisitos mínimos para cada qualidade de vídeo.",
+    "Qualidade básica para conexões mais lentas",
+    "Boa qualidade para a maioria dos conteúdos",
+    "Alta definição para TVs maiores"
+  ]
+}

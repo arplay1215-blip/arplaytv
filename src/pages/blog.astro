@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase, site } from '../config';
+
+const meta = {
+  title: 'Blog Arplay: guias de IPTV, Smart TV e internet para streaming',
+  description:
+    'Artigos Arplay sobre instalação, comparação com TV tradicional, velocidade de banda larga e curadoria de filmes — conteúdo original para ranquear bem no Google.',
+  keywords: `${keywordsBase}, blog streaming, tutorial Smart TV, banda larga para vídeo`,
+};
+
+const posts = [
+  {
+    id: 'post-streaming-2026',
+    title: 'Curadoria Arplay: filmes para maratonar em 2026',
+    excerpt:
+      'Seleção editorial da equipe com foco em títulos que brilham em painéis grandes — sem copiar listas genéricas da web.',
+    href: '/blog#post-streaming-2026',
+    tag: 'Filmes e séries',
+  },
+  {
+    id: 'post-smarttv-guia',
+    title: 'Smart TV em 2026: preparar sistema e liberar apps IPTV',
+    excerpt:
+      'Checklist de atualização de firmware, espaço em disco e permissões para players que a Arplay recomenda.',
+    href: '/blog#post-smarttv-guia',
+    tag: 'Tutoriais',
+  },
+  {
+    id: 'post-serie-habitos',
+    title: 'Como organizar maratonas sem travar a rede doméstica',
+    excerpt:
+      'Agenda de bandwidth, priorização QoS e pausas inteligentes para não saturar o Wi-Fi da família.',
+    href: '/blog#post-serie-habitos',
+    tag: 'Dicas de rede',
+  },
+  {
+    id: 'post-mercado-paytv',
+    title: 'Streaming por IP versus pacote clássico de TV paga',
+    excerpt:
+      'Leitura honesta sobre custo total, flexibilidade de canais e papel da internet fibra na equação.',
+    href: '/faq',
+    tag: 'Mercado',
+  },
+  {
+    id: 'post-mbps',
+    title: 'Medir Mbps real: testes que não mentem para o IPTV',
+    excerpt:
+      'Por que speedtest no celular não substitui medição no roteador e como interpretar jitter para vídeo.',
+    href: '/teste-iptv',
+    tag: 'Infraestrutura',
+  },
+  {
+    id: 'post-audio-trilha',
+    title: 'Áudio dublado, legendado e trilhas alternativas',
+    excerpt:
+      'Como localizar faixas de idioma dentro do player e quando vale pena forçar PCM estéreo.',
+    href: '/blog#post-audio-trilha',
+    tag: 'Experiência',
+  },
+];
+
+const filters = [
+  ['Todos', 11],
+  ['Filmes e séries', 2],
+  ['Tutoriais', 2],
+  ['Mercado', 1],
+  ['Dicas de rede', 1],
+  ['Infraestrutura', 1],
+  ['Experiência', 1],
+  ['Novidades Arplay', 2],
+] as const;
+
+const blogJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: 'Blog Arplay IPTV',
+  description: meta.description,
+  url: `${site.url}/blog`,
+  publisher: { '@type': 'Organization', name: site.nameLong, url: site.url },
+  blogPost: posts.map((p) => ({
+    '@type': 'BlogPosting',
+    headline: p.title,
+    description: p.excerpt,
+    url: `${site.url}${p.href}`,
+  })),
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/blog" keywords={meta.keywords} schemaExtra={blogJsonLd}>
+  <section class="section-padding bg-[#08080c] pb-12 pt-28" aria-labelledby="blog-title">
+    <div class="container-custom">
+      <h1 id="blog-title" class="mb-4 text-4xl font-bold md:text-5xl">Central de conteúdo Arplay</h1>
+      <p class="max-w-2xl text-muted-foreground">
+        Texto pensado para quem quer entender IPTV além do slogan: instalação, rede, comparativos e hábitos de consumo —
+        tudo alinhado à experiência real dos assinantes.
+      </p>
+      <p class="mt-4 text-sm font-medium text-primary">11 artigos no arquivo editorial</p>
+
+      <nav class="mt-10 flex flex-wrap gap-2" aria-label="Categorias do blog">
+        {filters.map(([label, n]) => (
+          <span class="inline-flex min-h-11 items-center rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-foreground">
+            {label} ({n})
+          </span>
+        ))}
+      </nav>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#0a0b12]" aria-label="Lista de artigos">
+    <div class="container-custom grid gap-8 md:grid-cols-2">
+      {posts.map((post) => (
+        <article id={post.id} class="flex flex-col overflow-hidden rounded-xl border border-border bg-[#111117]">
+          <a href={post.href} class="block shrink-0">
+            <img
+              src="/reference/blog/images/img-001.svg"
+              alt={`Ilustração: ${post.title}`}
+              class="h-48 w-full bg-muted object-cover object-center"
+              width="800"
+              height="400"
+              loading="lazy"
+            />
+          </a>
+          <div class="flex flex-1 flex-col p-6">
+            <span class="mb-2 text-xs font-medium uppercase tracking-wide text-primary">{post.tag}</span>
+            <h2 class="mb-3 text-xl font-bold leading-tight">
+              <a href={post.href} class="hover:text-primary">{post.title}</a>
+            </h2>
+            <p class="mb-6 flex-1 text-sm text-muted-foreground">{post.excerpt}</p>
+            <a href={post.href} class="text-sm font-semibold text-primary hover:underline">Abrir artigo</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117] text-center" aria-labelledby="blog-cta">
+    <div class="container-custom">
+      <h2 id="blog-cta" class="mb-6 text-2xl font-bold">Leu, entendeu, quer validar na prática?</h2>
+      <a href="/teste-iptv" class="btn-gold">Solicitar teste Arplay</a>
+    </div>
+  </section>
+</BaseLayout>

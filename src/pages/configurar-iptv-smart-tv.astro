@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase, site } from '../config';
+
+const meta = {
+  title: 'Como configurar IPTV na Samsung, LG, Android TV e TV Box | Arplay',
+  description:
+    'Passo a passo para configurar IPTV em Smart TV Samsung (Tizen), LG (webOS), Android TV / Google TV e TV Box. Players, rede e suporte Arplay no WhatsApp.',
+  keywords: `${keywordsBase}, configurar IPTV Samsung, IPTV LG webOS, Android TV IPTV, TV Box IPTV`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/configurar-iptv-smart-tv" keywords={meta.keywords}>
+  <article class="section-padding container-custom max-w-3xl">
+    <header class="mb-10 pt-8">
+      <h1 class="mb-4 text-3xl font-bold md:text-4xl">Configurar IPTV: Samsung, LG, Android TV e TV Box</h1>
+      <p class="text-lg text-muted-foreground">
+        Guia Arplay com foco em <strong>Smart TV Samsung</strong>, <strong>LG</strong>, <strong>Android TV</strong> /{' '}
+        <strong>Google TV</strong> e <strong>TV Box</strong>. Os dados de login (URL, usuário, senha) vêm do atendimento
+        após <a href="/teste-iptv" class="text-primary hover:underline">teste</a> ou assinatura — não use listas
+        aleatórias da internet.
+      </p>
+    </header>
+
+    <div class="space-y-10 text-muted-foreground">
+      <section class="rounded-xl border border-border bg-card p-6">
+        <h2 class="mb-4 text-xl font-bold text-foreground">Antes de começar (todas as TVs)</h2>
+        <ul class="list-inside list-disc space-y-2">
+          <li>Conecte na internet (Wi-Fi 5 GHz ou cabo Ethernet).</li>
+          <li>Atualize o firmware da TV ou do box.</li>
+          <li>Tenha em mãos o app indicado pela Arplay: ex.{' '}
+            <a href="/iptv-smarters-pro" class="text-primary">Smarters Pro</a>,{' '}
+            <a href="/iptv-xciptv" class="text-primary">XCIPTV</a>, etc.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="mb-3 text-2xl font-bold text-foreground">Samsung Smart TV (Tizen)</h2>
+        <p class="mb-3">
+          Abra a loja de aplicativos (Samsung Apps / Galaxy Store na TV). Busque o player recomendado pelo suporte. Se o
+          app não existir na região, a Arplay pode sugerir alternativa (Fire Stick, TV Box ou espelhamento controlado).
+        </p>
+        <ol class="list-inside list-decimal space-y-2">
+          <li>Instalar o aplicativo oficial indicado.</li>
+          <li>Abrir e escolher login por Xtream API / lista, conforme orientação.</li>
+          <li>Inserir URL do servidor, usuário e senha fornecidos pela Arplay.</li>
+          <li>Sincronizar e testar um canal ao vivo e um VOD.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 class="mb-3 text-2xl font-bold text-foreground">LG Smart TV (webOS)</h2>
+        <p class="mb-3">
+          Acesse a LG Content Store. A disponibilidade de players IPTV varia por país e ano do modelo. webOS mais antigo
+          pode precisar de dispositivo externo.
+        </p>
+        <ol class="list-inside list-decimal space-y-2">
+          <li>Localizar o app homologado Arplay na loja.</li>
+          <li>Permitir permissões de rede e armazenamento se solicitado.</li>
+          <li>Configurar perfil com dados enviados pelo WhatsApp.</li>
+          <li>Reiniciar o app se a grade não carregar na primeira tentativa.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 class="mb-3 text-2xl font-bold text-foreground">Android TV / Google TV</h2>
+        <p class="mb-3">
+          TCL, Sony, Philips e sticks certificados usam Google Play na TV. Instale o player pela loja e use controle ou
+          teclado para digitar URL sem erro.
+        </p>
+        <ol class="list-inside list-decimal space-y-2">
+          <li>Play Store → buscar nome exato do app indicado.</li>
+          <li>Login com método Xtream / playlist conforme tutorial Arplay.</li>
+          <li>Ativar atualização automática de apps nas configurações do sistema.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 class="mb-3 text-2xl font-bold text-foreground">TV Box (Android)</h2>
+        <p class="mb-3">
+          Conecte o box na HDMI, configure rede e, se necessário, habilite “fontes desconhecidas” apenas para APK
+          autorizado pelo suporte. Prefira loja do fabricante quando existir.
+        </p>
+        <ol class="list-inside list-decimal space-y-2">
+          <li>Instalar player (Assist Plus, Smarters, XCIPTV — o que a Arplay indicar).</li>
+          <li>Ajustar resolução de saída para combinar com a TV (1080p ou 4K).</li>
+          <li>Usar cabo de rede no box se possível.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 class="mb-3 text-2xl font-bold text-foreground">Travou?</h2>
+        <p>
+          Confira data/hora automática, troque DNS apenas se orientado, limpe cache do app e envie foto do erro no{' '}
+          <a href="/contato" class="text-primary">WhatsApp Arplay</a>. Leia também{' '}
+          <a href="/teste-iptv" class="text-primary">requisitos de internet</a>.
+        </p>
+      </section>
+    </div>
+
+    <div class="mt-12 flex flex-wrap gap-4">
+      <a href="/contato" class="btn-gold">Pedir credenciais e ajuda</a>
+      <a href="/iptv-2026" class="btn-outline-light">IPTV 2026</a>
+    </div>
+  </article>
+</BaseLayout>

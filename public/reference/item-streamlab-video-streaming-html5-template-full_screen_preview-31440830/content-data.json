@@ -1,0 +1,38 @@
+{
+  "colors": {
+    "bg": [],
+    "text": [
+      "#313131"
+    ],
+    "accent": [
+      "#0000ee"
+    ]
+  },
+  "fonts": [],
+  "sections": [
+    {
+      "tag": "div",
+      "heading": "preview.themeforest.net",
+      "layout": "flex"
+    }
+  ],
+  "nav": [],
+  "buttons": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "preview.themeforest.net"
+    },
+    {
+      "tag": "h2",
+      "text": "Executando verificação de segurança"
+    },
+    {
+      "tag": "h2",
+      "text": "Verificação bem-sucedida. Esperando a resposta de preview.themeforest.net"
+    }
+  ],
+  "keyText": [
+    "Este site utiliza um serviço de segurança para proteção contra bots maliciosos. Esta página é exibida enquanto o site verifica se você não é um bot."
+  ]
+}

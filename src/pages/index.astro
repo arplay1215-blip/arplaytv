@@ -1,0 +1,295 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase } from '../config';
+
+const meta = {
+  title: 'IPTV no Brasil com teste grátis: canais, filmes e séries online',
+  description:
+    'Conheça a Arplay: streaming de TV por internet com período de avaliação sem custo, imagem nítida em múltiplas resoluções e atendimento humano. Entenda como funciona antes de contratar.',
+  keywords: `${keywordsBase}, filmes online, séries streaming, lista M3U, EPG`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/" keywords={meta.keywords}>
+  <section
+    class="relative overflow-hidden bg-[#ffbf00] pb-16 pt-28 text-[#08080c] md:pb-24 md:pt-36"
+    aria-labelledby="hero-heading"
+  >
+    <div class="container-custom relative z-10 grid gap-10 lg:grid-cols-2 lg:items-center">
+      <div>
+        <h1 id="hero-heading" class="mb-6 text-3xl font-bold leading-tight md:text-4xl lg:text-5xl">
+          TV por internet com a Arplay: teste grátis e entretenimento em qualquer tela
+        </h1>
+        <p class="mb-8 max-w-xl text-lg text-[#111117]/90">
+          A Arplay reúne transmissão ao vivo e acervo sob demanda em um único ecossistema. Experimente sem pagar
+          adiantado, meça a fluidez na sua rede e só então escolha o plano que combina com sua casa.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="/teste-iptv" class="btn-gold bg-[#111117] !text-[#ffbf00] hover:!bg-[#08080c]">Teste IPTV grátis</a>
+          <a href="/planos-iptv" class="inline-flex min-h-11 items-center justify-center rounded-[var(--radius)] border-2 border-[#08080c] px-6 py-3 font-semibold hover:bg-[#08080c] hover:text-[#ffbf00]">
+            Ver planos e valores
+          </a>
+        </div>
+      </div>
+      <div class="relative">
+        <img
+          src="https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&h=600&fit=crop"
+          alt="Família assistindo streaming de TV por internet na sala"
+          class="max-h-[400px] w-full rounded-xl object-cover shadow-2xl"
+          width="800"
+          height="600"
+          loading="eager"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background" aria-labelledby="intro-iptv">
+    <div class="container-custom text-center">
+      <h2 id="intro-iptv" class="mx-auto mb-6 max-w-4xl text-2xl font-bold md:text-3xl">
+        Por que milhares de brasileiros pesquisam IPTV — e como a Arplay se diferencia
+      </h2>
+      <p class="mx-auto max-w-3xl text-muted-foreground">
+        Em vez de depender só de grade fixa da operadora, você passa a consumir sinal digital pela banda larga. A Arplay
+        prioriza orientação clara: qual app usar, como medir sua velocidade real e o que esperar de cada resolução antes
+        de fechar qualquer pacote.
+      </p>
+      <a href="/teste-iptv" class="btn-gold mt-10">Quero testar a Arplay</a>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="what-iptv">
+    <div class="container-custom">
+      <h2 id="what-iptv" class="mb-12 text-center text-3xl font-bold">O que é IPTV na prática?</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        <article class="card-premium">
+          <h3 class="mb-3 text-xl font-bold text-primary">Conceito em poucas linhas</h3>
+          <p class="text-muted-foreground">
+            Imagine a programação chegando como dados pela sua Wi-Fi ou cabo, em vez de sinal exclusivo de cabo ou
+            parabólica. Esse é o núcleo do IPTV: playback contínuo usando a mesma internet que você já paga.
+          </p>
+        </article>
+        <article class="card-premium">
+          <h3 class="mb-3 text-xl font-bold text-primary">Do login à imagem na TV</h3>
+          <p class="text-muted-foreground">
+            Depois de credenciais liberadas pela Arplay, você instala um player homologado, insere URL ou lista quando
+            aplicável e o app conversa com os servidores. O resultado é grade linear mais acervo para ver quando quiser.
+          </p>
+        </article>
+        <article class="card-premium">
+          <h3 class="mb-3 text-xl font-bold text-primary">Benefícios que o usuário sente</h3>
+          <p class="text-muted-foreground">
+            Portabilidade entre aparelhos, menos fidelidade engessada e possibilidade de subir de plano conforme a
+            família cresce — sempre com suporte explicando cada passo em português.
+          </p>
+        </article>
+        <article class="card-premium">
+          <h3 class="mb-3 text-xl font-bold text-primary">IPTV x pacote tradicional de TV</h3>
+          <p class="text-muted-foreground">
+            Operadoras clássicas muitas vezes amarram equipamento e pacotes. Na abordagem Arplay, a internet é o
+            “meio”, e você escala telas conforme regra do plano — sem obra ou visita técnica em muitos casos.
+          </p>
+          <a href="/faq" class="mt-4 inline-block text-sm font-medium text-primary hover:underline">Comparar IPTV com TV a cabo</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background" aria-labelledby="what-trial">
+    <div class="container-custom">
+      <h2 id="what-trial" class="mb-12 text-center text-3xl font-bold">Avaliação gratuita Arplay: o que muda na sua decisão</h2>
+      <div class="grid gap-6 md:grid-cols-3">
+        <article class="card-premium">
+          <h3 class="mb-3 text-lg font-bold text-primary">Janela de teste real</h3>
+          <p class="text-sm text-muted-foreground">
+            Você não fica só com promessa de catálogo: entra, zapeia, testa VOD e vê se o ping da sua casa aguenta o
+            bitrate nas horas de pico.
+          </p>
+        </article>
+        <article class="card-premium">
+          <h3 class="mb-3 text-lg font-bold text-primary">Fluxo simples com a equipe</h3>
+          <p class="text-sm text-muted-foreground">
+            Chama no WhatsApp, informa modelos de TV e roteador, recebe credenciais e um mini guia. Em poucos minutos
+            você já valida se a experiência Arplay fecha com seu perfil.
+          </p>
+        </article>
+        <article class="card-premium">
+          <h3 class="mb-3 text-lg font-bold text-primary">Decisão com dados, não com achismo</h3>
+          <p class="text-sm text-muted-foreground">
+            Cada lar tem um cenário de rede diferente. O trial existe para você não depender de review genérico na
+            internet — você vira o juiz do seu próprio sofá.
+          </p>
+        </article>
+      </div>
+      <div class="mt-10 text-center">
+        <a href="/teste-iptv" class="btn-gold">Ativar minha avaliação agora</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="watch">
+    <div class="container-custom">
+      <h2 id="watch" class="mb-12 text-center text-3xl font-bold">O que você desbloqueia no catálogo</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          {
+            t: 'Grade ao vivo',
+            d: 'Jornais, variedades e eventos em tempo real, com troca rápida entre canais.',
+            src: 'https://picsum.photos/seed/arplay1/640/400',
+            alt: 'Transmissão ao vivo em smart TV',
+          },
+          {
+            t: 'Cinema sob demanda',
+            d: 'Filmes para maratona noturna, de blockbuster a títulos independentes.',
+            src: 'https://picsum.photos/seed/arplay2/640/400',
+            alt: 'Assistente escolhendo filme no streaming',
+          },
+          {
+            t: 'Séries e temporadas',
+            d: 'Acompanhe arcos longos com episódios organizados e retomada fácil.',
+            src: 'https://picsum.photos/seed/arplay3/640/400',
+            alt: 'Série em reprodução no tablet',
+          },
+          {
+            t: 'Mundo e idiomas',
+            d: 'Programação internacional para quem quer variedade além da TV aberta.',
+            src: 'https://picsum.photos/seed/arplay4/640/400',
+            alt: 'Conteúdo internacional na tela',
+          },
+        ].map((x) => (
+          <article class="overflow-hidden rounded-xl border border-border bg-card">
+            <img src={x.src} alt={x.alt} class="h-40 w-full object-cover" width="640" height="400" loading="lazy" />
+            <div class="p-4">
+              <h3 class="mb-2 font-bold text-primary">{x.t}</h3>
+              <p class="text-sm text-muted-foreground">{x.d}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+      <p class="mt-8 text-center text-muted-foreground">
+        Quer o detalhamento por gênero? Abra a página <a href="/conteudos" class="text-primary hover:underline">Conteúdos Arplay</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="benefits">
+    <div class="container-custom">
+      <h2 id="benefits" class="mb-12 text-center text-3xl font-bold">Por que assinar com a Arplay</h2>
+      <ul class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {[
+          ['Resolução que acompanha sua TV', 'De HD a 4K, respeitando o limite do aparelho e da sua franquia de internet.'],
+          ['Sinal pensado para uso diário', 'Infraestrutura voltada a sessões longas, não só a picos de marketing.'],
+          ['Humanos no suporte', '24h com gente que fala a mesma língua que você — sem robô empurrando script infinito.'],
+          ['Privacidade no processo', 'Orientamos boas práticas de senha, app oficial e canais de atendimento verificados.'],
+          ['Múltiplas telas coordenadas', 'Planos família pensados para sala, quarto e mobile sem conflito de login.'],
+          ['Go-live rápido', 'Depois da confirmação, focamos em liberar acesso e documentação objetiva.'],
+        ].map(([t, d]) => (
+          <li class="card-premium">
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background" aria-labelledby="devices">
+    <div class="container-custom">
+      <h2 id="devices" class="mb-12 text-center text-3xl font-bold">Onde a Arplay roda bem</h2>
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {[
+          ['Smart TV', 'Modelos com Android TV, webOS ou sistemas com loja de apps compatível com players IPTV.'],
+          ['TV Box e sticks', 'Pequenos aparelhos que modernizam TV antiga sem trocar o painel inteiro.'],
+          ['Android mobile', 'Smartphones e tablets para levar o mesmo login na viagem ou no quarto.'],
+          ['Apple iOS', 'iPhone e iPad com apps indicados pela equipe quando disponíveis para sua região.'],
+          ['Desktop e notebook', 'Windows, macOS ou Linux usando players dedicados ou soluções leves no browser.'],
+          ['Banda larga mínima', 'Quanto mais pixels, mais Mbps estáveis você precisa — confira a calculadora textual em Teste IPTV.'],
+        ].map(([t, d]) => (
+          <article class="card-premium">
+            <h3 class="mb-2 text-lg font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+      <p class="mt-8 text-center">
+        <a href="/teste-iptv" class="text-primary hover:underline">Smart TV Samsung ou LG: compatível com Arplay?</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="plans">
+    <div class="container-custom">
+      <h2 id="plans" class="mb-4 text-center text-3xl font-bold">Planos pensados para cada tamanho de lar</h2>
+      <p class="mx-auto mb-12 max-w-2xl text-center text-muted-foreground">
+        Linhas Essencial, Casa e Max — nomes comerciais internos Arplay para você comparar telas simultâneas, nível de
+        suporte e faixa de preço. Nada de letras miúdas escondidas: valores fechamos direto no WhatsApp.
+      </p>
+      <div class="grid gap-6 lg:grid-cols-3">
+        {[
+          { h: 'Essencial', p: 'Uma ou duas telas, ideal para quem mora sozinho ou quer validar o serviço com calma.' },
+          { h: 'Casa', p: 'Casais e famílias com sala + quarto, equilíbrio entre custo e número de sessões paralelas.' },
+          { h: 'Max', p: 'Rede grande, reuniões de fim de semana ou quem divide acesso entre parentes no mesmo plano.' },
+        ].map((x) => (
+          <article class="card-premium flex flex-col">
+            <h3 class="mb-3 text-2xl font-bold text-primary">{x.h}</h3>
+            <p class="mb-6 flex-1 text-muted-foreground">{x.p}</p>
+            <a href="/planos-iptv" class="btn-gold w-full justify-center text-center">Comparar pacotes</a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="faq-home">
+    <div class="container-custom max-w-3xl">
+      <h2 id="faq-home" class="mb-10 text-center text-3xl font-bold">Dúvidas que aparecem antes do checkout</h2>
+      <div class="space-y-3">
+        {[
+          ['Como a Arplay trata conformidade?', 'Esclarecemos no atendimento as condições do serviço e incentivamos uso responsável conforme a legislação aplicável.'],
+          ['Preciso trocar de operadora de internet?', 'Não necessariamente — mas links instáveis prejudicam a experiência; medimos isso no teste.'],
+          ['Consome muitos GB?', 'Streaming contínuo usa dados como qualquer vídeo HD/4K; Wi-Fi ilimitado é o cenário ideal.'],
+          ['Funciona em 5 GHz?', 'Sim, redes 5 GHz costumam reduzir interferência frente ao 2,4 GHz congestionado.'],
+          ['Tem contrato longo?', 'Não trabalhamos com fidelidade forçada nos pacotes divulgados neste site.'],
+          ['Como peço suporte pós-venda?', 'O mesmo WhatsApp da pré-venda acompanha renovação e troubleshooting.'],
+        ].map(([q, a]) => (
+          <details class="group rounded-lg border border-border bg-card p-4">
+            <summary class="cursor-pointer font-semibold text-foreground">{q}</summary>
+            <p class="mt-3 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+      <p class="mt-8 text-center">
+        <a href="/faq" class="btn-outline-light">FAQ completo Arplay</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background" aria-labelledby="testimonials">
+    <div class="container-custom">
+      <h2 id="testimonials" class="mb-12 text-center text-3xl font-bold">Histórias de quem já migrou com a Arplay</h2>
+      <div class="grid gap-6 md:grid-cols-3">
+        {[
+          ['“Troquei a TV a cabo depois que o teste mostrou imagem 4K estável na fibra.”', '— Mariana, Curitiba'],
+          ['“Suporte me passou app certo pro Fire Stick e em 20 min estava vendo jogo.”', '— André, Florianópolis'],
+          ['“Plano Casa atende dois adultos e duas crianças sem briga por canal.”', '— Fernanda, Porto Alegre'],
+        ].map(([q, n]) => (
+          <blockquote class="card-premium">
+            <p class="text-muted-foreground">{q}</p>
+            <footer class="mt-4 text-sm font-medium text-primary">{n}</footer>
+          </blockquote>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-gradient-to-b from-[#ffbf00]/20 to-background" aria-labelledby="cta-final">
+    <div class="container-custom text-center">
+      <h2 id="cta-final" class="mb-6 text-3xl font-bold">Pronto para levar a Arplay para sua sala?</h2>
+      <p class="mx-auto mb-8 max-w-xl text-muted-foreground">
+        Comece pelo teste gratuito, tire todas as dúvidas com o time e só então feche o plano que faz sentido para
+        você.
+      </p>
+      <a href="/teste-iptv" class="btn-gold">Iniciar teste Arplay</a>
+    </div>
+  </section>
+</BaseLayout>

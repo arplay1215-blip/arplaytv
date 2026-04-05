@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site, keywordsBase } from '../config';
+
+const meta = {
+  title: 'Contato Arplay: WhatsApp 24h para teste IPTV e suporte',
+  description:
+    'Fale com a Arplay pelo WhatsApp: trial gratuito, cotação Essencial/Casa/Max, ajuda técnica e renovação. Respostas rápidas, time humano, sem call center genérico.',
+  keywords: `${keywordsBase}, contato IPTV Brasil, WhatsApp streaming, suporte Smart TV`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/contato" keywords={meta.keywords}>
+  <section class="bg-[#25d366] pb-16 pt-28 text-[#08080c]" aria-labelledby="contact-hero">
+    <div class="container-custom text-center">
+      <h1 id="contact-hero" class="mb-6 text-4xl font-bold md:text-5xl">Canal oficial Arplay no WhatsApp</h1>
+      <p class="mx-auto max-w-2xl text-lg text-[#08080c]/90">
+        Central única para pré-venda, onboarding e pós-venda. Mande mensagem a qualquer hora — organizamos filas para
+        que ninguém fique sem resposta no meio da instalação.
+      </p>
+      <a
+        href={site.whatsapp}
+        class="mt-10 inline-flex min-h-12 items-center justify-center rounded-[var(--radius)] bg-[#08080c] px-8 py-3 font-semibold text-[#25d366] transition hover:bg-[#111117]"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Abrir conversa Arplay
+      </a>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="how-help">
+    <div class="container-custom">
+      <h2 id="how-help" class="mb-12 text-center text-3xl font-bold">Filas de atendimento especializadas</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        {[
+          ['Trial e demonstração', 'Receba credenciais, teste catálogo real e tire dúvidas antes do cartão.'],
+          ['Cotação comercial', 'Montamos pacote Essencial, Casa ou Max conforme número de telas.'],
+          ['Engenharia de sala', 'Debug de buffer, troca de player e ajuste fino de rede doméstica.'],
+          ['Renovação e upgrades', 'Migração de plano, recibo e histórico de pagamentos recentes.'],
+        ].map(([t, d]) => (
+          <article class="card-premium">
+            <h3 class="mb-2 text-lg font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="wa-section">
+    <div class="container-custom">
+      <h2 id="wa-section" class="mb-12 text-center text-3xl font-bold">Por que insistimos no WhatsApp</h2>
+      <p class="mx-auto mb-10 max-w-xl text-center text-muted-foreground">
+        Texto assíncrono com mídia rica (foto do erro, vídeo curto da TV) acelera diagnóstico versus telefone sem contexto
+        visual.
+      </p>
+      <div class="mx-auto grid max-w-3xl gap-6 md:grid-cols-3">
+        {[
+          ['Plantão estendido', 'Filas alternadas para cobrir fusos e picos de jogos ao vivo.'],
+          ['Especialistas do produto', 'Quem responde usa o mesmo painel que libera seu login.'],
+          ['Privacidade respeitada', 'Não compartilhamos conversas fora do fluxo necessário para resolver o chamado.'],
+        ].map(([t, d]) => (
+          <article class="rounded-xl border border-border bg-[#08080c] p-5 text-center">
+            <h3 class="mb-2 font-bold text-[#25d366]">{t}</h3>
+            <p class="text-xs text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+      <div class="mt-12 text-center">
+        <a href={site.whatsapp} class="btn-gold" target="_blank" rel="noopener noreferrer">Iniciar teste via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background text-center" aria-labelledby="contact-footer-cta">
+    <div class="container-custom">
+      <h2 id="contact-footer-cta" class="mb-6 text-2xl font-bold">Ainda pesquisando “IPTV confiável” no Google?</h2>
+      <p class="mx-auto mb-6 max-w-lg text-sm text-muted-foreground">
+        Comece pelo trial Arplay e compare com o que você já testou antes — decisão baseada em evidência, não em anúncio.
+      </p>
+      <a href="/teste-iptv" class="btn-outline-light">Página do teste grátis</a>
+    </div>
+  </section>
+</BaseLayout>

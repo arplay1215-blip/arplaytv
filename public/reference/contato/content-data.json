@@ -1,0 +1,144 @@
+{
+  "colors": {
+    "bg": [
+      "#25d366",
+      "#08080c",
+      "#111117"
+    ],
+    "text": [
+      "#fffaeb",
+      "#8f8fa3"
+    ],
+    "accent": [
+      "#fffaeb",
+      "#8f8fa3",
+      "#08080c"
+    ]
+  },
+  "fonts": [],
+  "sections": [
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "header"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "main",
+      "heading": "Fale Conosco"
+    },
+    {
+      "tag": "section",
+      "heading": "Fale Conosco"
+    },
+    {
+      "tag": "section",
+      "heading": "Como podemos ajudar?"
+    },
+    {
+      "tag": "section",
+      "heading": "WhatsApp"
+    },
+    {
+      "tag": "section",
+      "heading": "Atendimento 24h"
+    },
+    {
+      "tag": "footer",
+      "heading": "Pronto para experimentar o melhor IPTV?"
+    }
+  ],
+  "nav": [
+    "Arplay",
+    "Home",
+    "Teste IPTV",
+    "Planos",
+    "Conteúdos",
+    "Blog",
+    "FAQ",
+    "Contato",
+    "Teste IPTV Grátis"
+  ],
+  "buttons": [
+    "Teste IPTV Grátis",
+    "Pedir Teste IPTV Grátis"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Fale Conosco"
+    },
+    {
+      "tag": "h2",
+      "text": "Como podemos ajudar?"
+    },
+    {
+      "tag": "h3",
+      "text": "Solicitar Teste IPTV"
+    },
+    {
+      "tag": "h3",
+      "text": "Informações sobre Planos"
+    },
+    {
+      "tag": "h3",
+      "text": "Suporte Técnico"
+    },
+    {
+      "tag": "h3",
+      "text": "Renovar Assinatura"
+    },
+    {
+      "tag": "h2",
+      "text": "WhatsApp"
+    },
+    {
+      "tag": "h3",
+      "text": "Atendimento 24h"
+    },
+    {
+      "tag": "h3",
+      "text": "Suporte Especializado"
+    },
+    {
+      "tag": "h3",
+      "text": "Atendimento Seguro"
+    },
+    {
+      "tag": "h2",
+      "text": "Pronto para experimentar o melhor IPTV?"
+    },
+    {
+      "tag": "h3",
+      "text": "Navegação"
+    },
+    {
+      "tag": "h3",
+      "text": "Suporte"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "keyText": [
+    "Nosso atendimento é 100% via WhatsApp para garantir rapidez e praticidade. Estamos disponíveis 24 horas por dia, 7 dias por semana.",
+    "Peça seu teste gratuito e comece a assistir",
+    "Conheça nossos planos e preços",
+    "Ajuda com instalação ou problemas",
+    "Renove seu plano atual",
+    "Clique no botão abaixo para iniciar uma conversa direta com nossa equipe.",
+    "Resposta rápida • Atendimento humanizado",
+    "Suporte disponível a qualquer hora do dia ou da noite",
+    "Equipe técnica pronta para resolver qualquer problema",
+    "Seus dados protegidos em todas as conversas"
+  ]
+}

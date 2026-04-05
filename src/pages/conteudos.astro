@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase } from '../config';
+
+const meta = {
+  title: 'Catálogo Arplay: canais, filmes, séries e esportes por streaming',
+  description:
+    'Visão geral das verticais de entretenimento Arplay — ao vivo, cinema, infantis, notícias e internacional. Dicas de rede para estabilidade em HD e 4K.',
+  keywords: `${keywordsBase}, catálogo streaming, canais esportivos, filmes 4K, conteúdo infantil IPTV`,
+};
+
+const cats = [
+  ['Grade linear', 'Jornalismo, variedades e realities com zapping instantâneo.', 'https://picsum.photos/seed/arpc1/640/360', 'Canais ao vivo na smart TV'],
+  ['Cinema on demand', 'De estreias recentes a clássicos para revisitar quando bater saudade.', 'https://picsum.photos/seed/arpc2/640/360', 'Catálogo de filmes streaming'],
+  ['Séries e temporadas', 'Maratone arcos longos com autoplay controlado pelo player Arplay.', 'https://picsum.photos/seed/arpc3/640/360', 'Série em reprodução'],
+  ['Esporte ao vivo', 'Futebol, basquete e combates — ideal para telão e som de home theater.', 'https://picsum.photos/seed/arpc4/640/360', 'Transmissão esportiva'],
+  ['Infantil curado', 'Desenhos e educativos para manter os pequenos no mesmo ecossistema seguro.', 'https://picsum.photos/seed/arpc5/640/360', 'Conteúdo infantil na TV'],
+  ['Jornalismo contínuo', 'Mesas redondas e breaking news para quem acompanha o dia a dia.', 'https://picsum.photos/seed/arpc6/640/360', 'Notícias 24 horas'],
+  ['Música e shows', 'Clipes, festivais e performances para ambientar festa ou trabalho.', 'https://picsum.photos/seed/arpc7/640/360', 'Show musical na tela'],
+  ['Vozes do mundo', 'Pacotes internacionais para quem quer sotaques além do português.', 'https://picsum.photos/seed/arpc8/640/360', 'Canais internacionais'],
+];
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/conteudos" keywords={meta.keywords}>
+  <section class="section-padding bg-[#ffbf00] pb-20 pt-28 text-[#08080c]" aria-labelledby="content-hero">
+    <div class="container-custom text-center">
+      <h1 id="content-hero" class="mb-6 text-4xl font-bold md:text-5xl">Tudo o que entra na sua conta Arplay</h1>
+      <p class="mx-auto max-w-2xl text-lg text-[#111117]/90">
+        Não vendemos “lista misteriosa”: aqui você entende os eixos de programação — linear, sob demanda, esportes,
+        infantis — e como cada um reage à sua velocidade de download.
+      </p>
+      <a href="/teste-iptv" class="btn-gold mt-10 bg-[#111117] !text-[#ffbf00] hover:!bg-[#08080c]">Quero ver isso funcionando</a>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="categories">
+    <div class="container-custom">
+      <h2 id="categories" class="mb-12 text-center text-3xl font-bold text-[#fffaeb]">Verticais para cada mood</h2>
+      <p class="mx-auto mb-12 max-w-2xl text-center text-[#8f8fa3]">
+        Use o teste gratuito para navegar categorias reais; abaixo, um mapa mental do que clientes Arplay mais consomem.
+      </p>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {cats.map(([t, d, src, alt]) => (
+          <article class="overflow-hidden rounded-xl border border-white/10 bg-[#08080c]">
+            <img src={src} alt={alt} class="h-36 w-full object-cover" width="640" height="360" loading="lazy" />
+            <div class="p-4">
+              <h3 class="mb-2 font-bold text-[#ffbf00]">{t}</h3>
+              <p class="text-sm text-[#8f8fa3]">{d}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="dev-content">
+    <div class="container-custom">
+      <h2 id="dev-content" class="mb-12 text-center text-3xl font-bold">Telas homologadas pelo time</h2>
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        {[
+          ['Smart TV', 'Fabricantes com loja de apps aberta facilitam sideload oficial do player.'],
+          ['Stick e box', 'Fire OS ou Android puro — escolha conforme orçamento e entrada HDMI disponível.'],
+          ['Mobile', 'Android e iOS viram controle remoto extra ou segunda tela no quarto.'],
+          ['Computador', 'Ideal para quem trabalha home office e quer notícia em janela lateral.'],
+        ].map(([t, d]) => (
+          <article class="card-premium">
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#1a1a23]" aria-labelledby="stability">
+    <div class="container-custom">
+      <h2 id="stability" class="mb-12 text-center text-3xl font-bold">Rede que não trava o play</h2>
+      <div class="grid gap-6 md:grid-cols-3">
+        {[
+          ['Wi-Fi bem posicionado', 'Eleve o roteador, evite parede grossa entre ele e a TV principal.'],
+          ['Ethernet sempre vence', 'Cabo Cat6 barato salva sessões 4K quando o ar está congestionado.'],
+          ['QoS no roteador', 'Priorize a TV ou o stick na configuração avançada do seu modem.'],
+        ].map(([t, d]) => (
+          <article class="card-premium">
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+      <p class="mt-10 text-center text-sm text-muted-foreground">
+        Métricas detalhadas na página <a href="/teste-iptv" class="text-primary hover:underline">Teste IPTV Arplay</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background" aria-labelledby="speed">
+    <div class="container-custom">
+      <h2 id="speed" class="mb-12 text-center text-3xl font-bold">Resolução versus largura de banda</h2>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          ['480p', 'Útil em 4G instável ou como fallback automático do player.'],
+          ['720p', 'Ponto de partida sólido para TVs até 43".'],
+          ['1080p', 'Padrão ouro para painéis médios com painel 60 Hz.'],
+          ['2160p', 'Só vale se decoder e HDMI aguentam HDR/SDR nativo.'],
+        ].map(([t, d]) => (
+          <article class="card-premium text-center">
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-gradient-to-b from-[#ffbf00]/20 to-[#111117] text-center" aria-labelledby="catalog-cta">
+    <div class="container-custom">
+      <h2 id="catalog-cta" class="mb-6 text-3xl font-bold">Chega de imagem estática — experimente ao vivo</h2>
+      <p class="mx-auto mb-8 max-w-lg text-muted-foreground">O trial mostra o catálogo real, não print de marketing.</p>
+      <a href="/teste-iptv" class="btn-gold">Agendar teste Arplay</a>
+    </div>
+  </section>
+</BaseLayout>

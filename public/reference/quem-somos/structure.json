@@ -1,0 +1,36 @@
+{
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Quem Somos"
+    },
+    {
+      "tag": "h2",
+      "text": "Nossa História"
+    },
+    {
+      "tag": "h2",
+      "text": "Missão"
+    },
+    {
+      "tag": "h2",
+      "text": "O Que Fazemos"
+    },
+    {
+      "tag": "h2",
+      "text": "Valores"
+    },
+    {
+      "tag": "h2",
+      "text": "Metodologia"
+    },
+    {
+      "tag": "h3",
+      "text": "Navegação"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ]
+}

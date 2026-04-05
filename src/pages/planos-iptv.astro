@@ -1,0 +1,162 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase } from '../config';
+
+const meta = {
+  title: 'Planos Arplay IPTV: Essencial, Casa e Max sem fidelidade',
+  description:
+    'Compare pacotes Arplay para uma, várias ou muitas telas. Streaming HD a 4K, suporte WhatsApp e renovação flexível. Solicite valores atualizados em tempo real.',
+  keywords: `${keywordsBase}, plano IPTV família, múltiplas telas, sem fidelidade, preço IPTV Brasil`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/planos-iptv" keywords={meta.keywords}>
+  <section class="section-padding bg-[#111117]" aria-labelledby="plans-hero">
+    <div class="container-custom text-center">
+      <h1 id="plans-hero" class="mb-6 text-4xl font-bold md:text-5xl">Planos Arplay para cada rotina doméstica</h1>
+      <p class="mx-auto max-w-2xl text-muted-foreground">
+        Três camadas — Essencial, Casa e Max — traduzem quantas sessões paralelas você precisa, não jargão de
+        marketing. Todos incluem acesso ao mesmo ecossistema de canais e VOD; o que muda é o teto de simultaneidade e o
+        nível de prioridade no suporte.
+      </p>
+      <a href="/teste-iptv" class="btn-gold mt-8">Experimente antes de escolher</a>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background" aria-labelledby="plan-tier">
+    <div class="container-custom">
+      <div class="grid gap-8 lg:grid-cols-3">
+        <article class="card-premium lg:col-span-1" aria-labelledby="plan-essencial">
+          <h2 id="plan-essencial" class="mb-4 text-2xl font-bold text-primary">Essencial</h2>
+          <p class="mb-6 text-muted-foreground">
+            Pensado para estúdios, repúblicas leves ou quem quer validar a Arplay com uma TV principal e eventualmente um
+            mobile no quarto.
+          </p>
+          <a href="/contato" class="btn-gold w-full justify-center">Pedir cotação Essencial</a>
+        </article>
+        <article class="card-premium ring-2 ring-primary/40 lg:col-span-1" aria-labelledby="plan-casa">
+          <h2 id="plan-casa" class="mb-4 text-2xl font-bold text-primary">Casa</h2>
+          <p class="mb-6 text-muted-foreground">
+            O equilíbrio mais pedido: sala + quarto, ou adultos e crianças assistindo conteúdos diferentes ao mesmo
+            tempo sem disputa de buffer.
+          </p>
+          <a href="/contato" class="btn-gold w-full justify-center">Quero plano Casa</a>
+        </article>
+        <article class="card-premium lg:col-span-1" aria-labelledby="plan-max">
+          <h2 id="plan-max" class="mb-4 text-2xl font-bold text-primary">Max</h2>
+          <p class="mb-6 text-muted-foreground">
+            Para redes grandes, fim de semana com parentes ou quem divide custo entre amigos de forma consciente (sempre
+            dentro das regras acordadas no contrato verbal com o time).
+          </p>
+          <a href="/contato" class="btn-gold w-full justify-center">Falar sobre Max</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="compare">
+    <div class="container-custom overflow-x-auto">
+      <h2 id="compare" class="mb-10 text-center text-3xl font-bold">Tabela comparativa objetiva</h2>
+      <table class="w-full min-w-[600px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b border-border text-muted-foreground">
+            <th class="p-4 font-semibold">Benefício</th>
+            <th class="p-4 font-semibold">Essencial</th>
+            <th class="p-4 font-semibold">Casa</th>
+            <th class="p-4 font-semibold">Max</th>
+          </tr>
+        </thead>
+        <tbody class="text-muted-foreground">
+          {[
+            ['Biblioteca linear + sob demanda', '✓', '✓', '✓'],
+            ['Streaming até 4K onde disponível', '✓', '✓', '✓'],
+            ['Sessões simultâneas', '1–2', '2–4', '4+'],
+            ['Fila prioritária suporte', '—', '✓', '✓✓'],
+            ['Renovação mensal flexível', '✓', '✓', '✓'],
+          ].map(([a, b, c, d]) => (
+            <tr class="border-b border-border/60">
+              <td class="p-4 text-foreground">{a}</td>
+              <td class="p-4">{b}</td>
+              <td class="p-4">{c}</td>
+              <td class="p-4">{d}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="mt-6 text-center text-sm text-muted-foreground">
+        Valores e promoções sazonais ficam no <a href="/contato" class="text-primary hover:underline">WhatsApp oficial Arplay</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="which-plan">
+    <div class="container-custom">
+      <h2 id="which-plan" class="mb-12 text-center text-3xl font-bold">Qual pacote combina com você?</h2>
+      <div class="grid gap-6 md:grid-cols-3">
+        <article class="card-premium">
+          <h3 class="mb-3 font-bold text-primary">Mora sozinho ou divide pouco?</h3>
+          <p class="text-sm text-muted-foreground">Essencial entrega o núcleo completo sem pagar por telas ociosas.</p>
+        </article>
+        <article class="card-premium">
+          <h3 class="mb-3 font-bold text-primary">Duas TVs ligadas quase sempre?</h3>
+          <p class="text-sm text-muted-foreground">Casa evita fila de espera quando criança e adulto querem canais diferentes.</p>
+        </article>
+        <article class="card-premium">
+          <h3 class="mb-3 font-bold text-primary">Eventos com muita gente?</h3>
+          <p class="text-sm text-muted-foreground">Max distribui folga de banda entre vários decoders e handhelds.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background" aria-labelledby="included">
+    <div class="container-custom">
+      <h2 id="included" class="mb-12 text-center text-3xl font-bold">Transversal em qualquer assinatura</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          ['Zero fidelidade castradora', 'Cancele avisando com antecedência mínima combinada — sem multa escondida.'],
+          ['Onboarding acelerado', 'Documentação enxuta para você colocar no ar no mesmo dia útil, quando possível.'],
+          ['Política clara de telas', 'Saiba quantos logins paralelos pode usar antes de fechar o pedido.'],
+          ['Suporte que conhece o produto', 'Nada de call center genérico lendo script de outra empresa.'],
+        ].map(([t, d]) => (
+          <article class="card-premium">
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#1a1a23]" aria-labelledby="plan-faq">
+    <div class="container-custom max-w-3xl">
+      <h2 id="plan-faq" class="mb-10 text-center text-3xl font-bold">Financeiro e logística</h2>
+      <div class="space-y-3">
+        {[
+          ['Posso mudar de Essencial para Casa depois?', 'Sim, pedimos só o delta proporcional conforme regra do mês.'],
+          ['4K em todos?', 'O sinal 4K depende do canal e da sua TV; o plano libera o teto técnico.'],
+          ['Formas de pagamento?', 'PIX, cartão e outras alternativas informadas pelo financeiro Arplay.'],
+          ['Renovação automática?', 'Opcional; você escolhe lembrete manual ou recorrência.'],
+          ['E se eu atrasar um dia?', 'Há tolerância curta — detalhamos no primeiro pagamento.'],
+          ['Mesmo login em casa e no trabalho?', 'Respeitando teto simultâneo, sim.'],
+        ].map(([q, a]) => (
+          <details class="rounded-lg border border-border bg-background p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#ffbf00]/10 text-center" aria-labelledby="plans-cta">
+    <div class="container-custom">
+      <h2 id="plans-cta" class="mb-6 text-3xl font-bold">Ainda em dúvida entre Essencial, Casa ou Max?</h2>
+      <p class="mb-8 text-muted-foreground">Mande um “oi” com quantas TVs e pessoas usam internet no seu lar.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="/contato" class="btn-gold">Chamar especialista</a>
+        <a href="/teste-iptv" class="btn-outline-light">Ir para teste grátis</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase } from '../config';
+
+const meta = {
+  title: 'HD Player IPTV: uso em Android e dicas Arplay',
+  description:
+    'HD Player é um app reprodutor usado em cenários IPTV no Android. Saiba requisitos, diferença para outros players e como a Arplay envia credenciais com suporte.',
+  keywords: `${keywordsBase}, HD Player IPTV, player HD Android, streaming celular`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/hd-player" keywords={meta.keywords}>
+  <article class="section-padding container-custom max-w-3xl">
+    <header class="mb-10 pt-8">
+      <h1 class="mb-4 text-3xl font-bold md:text-4xl">HD Player para IPTV: visão Arplay</h1>
+      <p class="text-lg text-muted-foreground">
+        <strong>HD Player</strong> costuma ser escolhido em celulares e tablets Android por interface simples. Como
+        qualquer player, ele depende de fonte e credenciais válidas — fornecidas pela Arplay após o cadastro ou trial.
+      </p>
+    </header>
+
+    <div class="space-y-8 text-muted-foreground">
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Quando faz sentido</h2>
+        <p>
+          Ótimo para validar login no quarto ou na viagem. Para TV 4K fixa na sala, muitas vezes migraremos você para
+          app com melhor suporte a controle remoto e EPG completo.
+        </p>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Passos genéricos</h2>
+        <ol class="list-inside list-decimal space-y-2">
+          <li>Instalar pela loja ou pacote autorizado pelo suporte.</li>
+          <li>Adicionar perfil com dados Arplay.</li>
+          <li>Checar atualização de lista e testar VOD curto.</li>
+        </ol>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Qualidade “HD” no nome</h2>
+        <p>
+          O nome não garante bitrate; quem define é a rede, o servidor e o codec do canal. Use Wi-Fi forte ou dados
+          ilimitados para não cair para SD automático.
+        </p>
+      </section>
+    </div>
+
+    <div class="mt-12 flex flex-wrap gap-4">
+      <a href="/contato" class="btn-gold">Falar com a Arplay</a>
+      <a href="/assist-plus" class="btn-outline-light">Assist Plus</a>
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,247 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase, site } from '../config';
+
+const meta = {
+  title: 'FAQ Arplay: dúvidas sobre IPTV, teste, planos e rede',
+  description:
+    'Respostas diretas sobre streaming Arplay, trial gratuito, planos Essencial/Casa/Max, instalação e glossário técnico (M3U, EPG, VOD). Ideal para rich results no Google.',
+  keywords: `${keywordsBase}, FAQ IPTV, glossário streaming, suporte Arplay`,
+};
+
+/** Mesmas respostas aparecem na página — alinhado ao FAQPage schema */
+const faqFeatured: { q: string; a: string }[] = [
+  {
+    q: 'O que é IPTV no contexto da Arplay?',
+    a: 'É televisão e vídeo sob demanda entregues pela sua internet, usando players compatíveis indicados pelo time Arplay após a liberação do acesso.',
+  },
+  {
+    q: 'Como peço o teste gratuito?',
+    a: 'Abra o WhatsApp oficial pelo site, informe modelos de aparelhos e aguarde as credenciais com o passo a passo de instalação.',
+  },
+  {
+    q: 'Preciso trocar de plano de internet?',
+    a: 'Não obrigatoriamente, mas conexões instáveis prejudicam a imagem. Medimos isso durante o período de avaliação.',
+  },
+  {
+    q: 'Quais planos existem?',
+    a: 'Três níveis comerciais — Essencial, Casa e Max — que diferem principalmente pelo número de telas simultâneas e prioridade de suporte.',
+  },
+  {
+    q: 'Há fidelidade contratual?',
+    a: 'Os pacotes divulgados neste site não incluem fidelidade forçada; condições finais são confirmadas no atendimento.',
+  },
+  {
+    q: 'Em quais aparelhos posso assistir?',
+    a: 'Smart TV, sticks, TV Box Android, celulares e computadores, desde que o app seja um dos homologados pela Arplay.',
+  },
+  {
+    q: 'Wi-Fi ou cabo: o que a Arplay recomenda?',
+    a: 'Ethernet é mais previsível para 4K e Full HD; Wi-Fi de boa qualidade também funciona se o sinal for forte na sala.',
+  },
+  {
+    q: 'Como falo com suporte humano?',
+    a: 'Pelo mesmo canal de WhatsApp usado na venda, com atendimento contínuo para instalação e renovação.',
+  },
+];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqFeatured.map(({ q, a }) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
+  })),
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/faq" keywords={meta.keywords} schemaExtra={faqJsonLd}>
+  <section class="section-padding bg-[#08080c] pt-28" aria-labelledby="faq-h1">
+    <div class="container-custom max-w-3xl">
+      <h1 id="faq-h1" class="mb-6 text-4xl font-bold">Perguntas frequentes Arplay</h1>
+      <p class="text-muted-foreground">
+        Antes de abrir ticket, percorra os blocos abaixo — cobrimos desde conceito até ajuste fino de rede. Para trial,
+        vá direto à página <a href="/teste-iptv" class="text-primary hover:underline">Teste IPTV</a>.
+      </p>
+      <div class="direct-answer mt-8 rounded-lg border-l-4 border-primary bg-muted/40 p-6">
+        <h2 class="mb-2 text-lg font-bold text-primary">Resumo de 20 segundos</h2>
+        <p class="text-sm text-foreground/90">
+          A Arplay entrega sinal por internet com teste sem cartão, planos Essencial/Casa/Max sem fidelidade engessada e
+          suporte no WhatsApp para instalar o player certo em cada aparelho.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="faq-destaque">
+    <div class="container-custom max-w-3xl">
+      <h2 id="faq-destaque" class="mb-8 text-2xl font-bold">Dúvidas que mais chegam ao time</h2>
+      <div class="space-y-3">
+        {faqFeatured.map(({ q, a }) => (
+          <details class="rounded-lg border border-border bg-[#08080c] p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="faq-iptv">
+    <div class="container-custom max-w-3xl">
+      <h2 id="faq-iptv" class="mb-8 text-2xl font-bold">Conceitos e comparativos</h2>
+      <div class="space-y-3">
+        {[
+          ['IPTV consome muitos dados móveis?', 'Sim, comparado a áudio; prefira Wi-Fi ilimitado ou fibra fixa.'],
+          ['Posso levar o login para viagem?', 'Depende do plano e do dispositivo; alinhe com o suporte para não violar teto simultâneo.'],
+          ['Funciona com VPN?', 'VPN pode alterar rota e latência; só use se o suporte Arplay indicar cenário específico.'],
+          ['Preciso de antena parabólica?', 'Não para o modelo baseado em internet banda larga.'],
+        ].map(([q, a]) => (
+          <details class="rounded-lg border border-border bg-[#111117] p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="faq-trial">
+    <div class="container-custom max-w-3xl">
+      <h2 id="faq-trial" class="mb-8 text-2xl font-bold">Trial e migração de plano</h2>
+      <div class="space-y-3">
+        {[
+          ['O teste mostra o mesmo catálogo pago?', 'Sim, a proposta é espelhar a experiência real antes da cobrança.'],
+          ['Posso estender o trial?', 'Negociável caso precise validar outro aparelho — fale com o atendente.'],
+          ['Cartão é guardado?', 'Não solicitamos cartão para liberar o período de avaliação descrito no site.'],
+          [
+            'Como renovo depois?',
+            'O WhatsApp envia lembrete; você confirma pagamento e recebe novo período de acesso.',
+          ],
+        ].map(([q, a]) => (
+          <details class="rounded-lg border border-border bg-[#08080c] p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="faq-plans">
+    <div class="container-custom max-w-3xl">
+      <h2 id="faq-plans" class="mb-8 text-2xl font-bold">Planos Essencial, Casa e Max</h2>
+      <div class="space-y-3">
+        {[
+          ['Onde vejo preços atualizados?', 'Somente no atendimento, pois campanhas sazonais mudam valores.'],
+          ['Posso dividir conta com vizinho?', 'Não recomendamos compartilhar fora do núcleo familiar acordado no plano.'],
+          ['Há multa por cancelamento?', 'Não há fidelidade nos pacotes citados aqui; avise com antecedência mínima combinada.'],
+          [
+            'Upgrade no meio do mês?',
+            'Possível mediante ajuste proporcional explicado pelo financeiro Arplay.',
+          ],
+        ].map(([q, a]) => (
+          <details class="rounded-lg border border-border bg-[#111117] p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="faq-dev">
+    <div class="container-custom max-w-3xl">
+      <h2 id="faq-dev" class="mb-8 text-2xl font-bold">Instalação e hardware</h2>
+      <div class="space-y-3">
+        {[
+          ['Qual app baixo na LG?', 'O suporte manda link oficial conforme modelo webOS e ano de fabricação.'],
+          ['Fire Stick trava ao trocar de canal?', 'Limpe cache ou faça factory reset guiado pelo time.'],
+          ['Posso usar Chromecast?', 'Depende do player; consulte antes para não perder áudio multi-canal.'],
+          ['PC com cabo HDMI na TV?', 'Funciona como segunda tela espelhada ou extendida, conforme tutorial enviado.'],
+        ].map(([q, a]) => (
+          <details class="rounded-lg border border-border bg-[#08080c] p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="faq-quality">
+    <div class="container-custom max-w-3xl">
+      <h2 id="faq-quality" class="mb-8 text-2xl font-bold">Qualidade de vídeo</h2>
+      <div class="space-y-3">
+        {[
+          ['Todos os canais são 4K?', 'Nem sempre — a resolução máxima depende da fonte e do seu hardware.'],
+          ['Imagem borrada só de noite?', 'Pode ser saturação do roteador vizinho; trocar canal Wi-Fi ajuda.'],
+          ['HDR não liga?', 'Verifique HDMI 2.0+, cabo certificado e configuração do player.'],
+          ['Áudio dessincronizado?', 'Ajuste buffer ou desative processamento de imagem extra da TV.'],
+        ].map(([q, a]) => (
+          <details class="rounded-lg border border-border bg-[#111117] p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="faq-support">
+    <div class="container-custom max-w-3xl">
+      <h2 id="faq-support" class="mb-8 text-2xl font-bold">Atendimento</h2>
+      <div class="space-y-3">
+        {[
+          ['Horário de pico demora mais?', 'Sim, finais de tarde concentram chamados; deixe mensagem estruturada com prints.'],
+          ['Posso pedir call de voz?', 'O canal padrão é texto/imagem no WhatsApp para rastreabilidade.'],
+          ['Há número alternativo?', 'Use somente links e botões deste domínio ({site.url}) para evitar golpe.'],
+        ].map(([q, a]) => (
+          <details class="rounded-lg border border-border bg-[#08080c] p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a.replace('{site.url}', site.url)}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#1a1a23]" aria-labelledby="glossary">
+    <div class="container-custom">
+      <h2 id="glossary" class="mb-10 text-center text-3xl font-bold">Mini glossário para busca orgânica</h2>
+      <p class="mx-auto mb-10 max-w-2xl text-center text-sm text-muted-foreground">
+        Termos que usuários digitam no Google ao pesquisar IPTV — definições em linguagem simples.
+      </p>
+      <dl class="mx-auto grid max-w-4xl gap-4 sm:grid-cols-2">
+        {[
+          ['IPTV', 'Televisão via protocolo IP — usa sua rede doméstica em vez de cabo exclusivo da operadora.'],
+          ['M3U / M3U8', 'Arquivo ou URL de lista que players leem para montar a grade.'],
+          ['EPG', 'Guia eletrônico com horário dos programas — melhora discoverability dentro do app.'],
+          ['VOD', 'Biblioteca para assistir quando quiser, pausando e retomando.'],
+          ['Buffer', 'Fila temporária de dados de vídeo; fila curta demais gera travamento.'],
+          ['Bitrate', 'Quantidade de dados por segundo; maior resolução exige bitrate maior estável.'],
+          ['Jitter', 'Variação de atraso entre pacotes — jitter alto prejudica live sports.'],
+          ['Latency', 'Tempo de ida e volta até o servidor — afeta zapping.'],
+          ['SD / HD / FHD / UHD', 'De 480p até 2160p — escolha conforme TV e internet.'],
+          ['Xtream UI', 'Painel comum em provedores de streaming IP — não confundir com marca Arplay.'],
+          ['TV Box', 'Aparelho Android dedicado à TV via HDMI.'],
+          ['Stick', 'Mini dongle HDMI com controle remoto próprio.'],
+          ['DNS', 'Tradutor de domínio; mudanças incorretas podem quebrar login.'],
+        ].map(([term, def]) => (
+          <div class="rounded-lg border border-border bg-[#08080c] p-4">
+            <dt class="font-bold text-primary">{term}</dt>
+            <dd class="mt-2 text-sm text-muted-foreground">{def}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background text-center" aria-labelledby="faq-more">
+    <div class="container-custom">
+      <h2 id="faq-more" class="mb-6 text-2xl font-bold">Faltou alguma resposta?</h2>
+      <a href="/contato" class="btn-gold">Conversar com a Arplay</a>
+    </div>
+  </section>
+</BaseLayout>

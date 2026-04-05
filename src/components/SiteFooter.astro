@@ -1,0 +1,60 @@
+---
+import { navPrimary, navFooter, navGuides, site } from '../config';
+---
+
+<footer class="border-t border-border bg-[#08080c]">
+  <div class="container-custom section-padding">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <h3 class="mb-4 text-lg font-bold text-primary">Navegação</h3>
+        <ul class="space-y-2 text-sm text-muted-foreground">
+          {navPrimary.map((item) => (
+            <li>
+              <a href={item.href} class="inline-block min-h-11 py-2 hover:text-foreground">{item.label}</a>
+            </li>
+          ))}
+          <li>
+            <a href="/faq" class="inline-block min-h-11 py-2 hover:text-foreground">FAQ</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="mb-4 text-lg font-bold text-primary">Suporte</h3>
+        <p class="mb-4 text-sm text-muted-foreground">
+          Atendimento via WhatsApp, todos os dias.
+        </p>
+        <a
+          href={site.whatsapp}
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#25D366] px-4 py-2 text-sm font-semibold text-white hover:bg-[#128C7E]"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp
+        </a>
+      </div>
+      <div>
+        <h3 class="mb-4 text-lg font-bold text-primary">Guias e players</h3>
+        <ul class="space-y-2 text-sm text-muted-foreground">
+          {navGuides.map((item) => (
+            <li>
+              <a href={item.href} class="inline-block min-h-11 py-2 hover:text-foreground">{item.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h3 class="mb-4 text-lg font-bold text-primary">Legal</h3>
+        <ul class="space-y-2 text-sm text-muted-foreground">
+          {navFooter.map((item) => (
+            <li>
+              <a href={item.href} class="inline-block min-h-11 py-2 hover:text-foreground">{item.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+    <p class="mt-12 text-center text-sm text-muted-foreground">
+      © {new Date().getFullYear()} {site.name}. Pronto para experimentar o melhor IPTV?
+    </p>
+  </div>
+</footer>

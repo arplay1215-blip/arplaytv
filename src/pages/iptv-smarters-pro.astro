@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase } from '../config';
+
+const meta = {
+  title: 'IPTV Smarters Pro: guia Arplay para Android, iOS e TV',
+  description:
+    'Smarters Pro é um dos players mais buscados para IPTV. Veja compatibilidade, diferenças entre lojas, login e como a Arplay envia dados de acesso com segurança.',
+  keywords: `${keywordsBase}, IPTV Smarters Pro, Smarters player, IPTV iPhone, IPTV Android`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/iptv-smarters-pro" keywords={meta.keywords}>
+  <article class="section-padding container-custom max-w-3xl">
+    <header class="mb-10 pt-8">
+      <h1 class="mb-4 text-3xl font-bold md:text-4xl">IPTV Smarters Pro: uso com credenciais Arplay</h1>
+      <p class="text-lg text-muted-foreground">
+        <strong>IPTV Smarters Pro</strong> (e variantes publicadas nas lojas) permite assistir listas compatíveis em
+        celular, tablet e TV. A Arplay indica a variante correta conforme sistema operacional e política da loja
+        (Google Play, App Store, etc.).
+      </p>
+    </header>
+
+    <div class="space-y-8 text-muted-foreground">
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Por que tantos nomes parecidos</h2>
+        <p>
+          Desenvolvedores publicam builds com sufixos diferentes (Lite, Pro, Player). Siga sempre o link que o suporte
+          Arplay enviar — assim você evita app clone ou versão desatualizada.
+        </p>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Cadastro no app</h2>
+        <p>
+          Normalmente você adiciona perfil com <em>Any Name</em>, URL base, usuário e senha. Não compartilhe print com
+          dados sensíveis em redes sociais; isso compromete sua linha e viola os termos Arplay.
+        </p>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Desempenho</h2>
+        <p>
+          Em iOS, feche apps em segundo plano. Em Android TV, prefira cabo Ethernet para 4K. Ajuste buffer nas
+          configurações avançadas apenas se o suporte sugerir.
+        </p>
+      </section>
+    </div>
+
+    <div class="mt-12 flex flex-wrap gap-4">
+      <a href="/contato" class="btn-gold">Receber dados no WhatsApp</a>
+      <a href="/hd-player" class="btn-outline-light">Ver HD Player</a>
+    </div>
+  </article>
+</BaseLayout>

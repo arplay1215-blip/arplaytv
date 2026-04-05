@@ -1,0 +1,136 @@
+{
+  "colors": {
+    "bg": [
+      "#08080c",
+      "#0a0b12",
+      "#111117"
+    ],
+    "text": [
+      "#fffaeb",
+      "#8f8fa3"
+    ],
+    "accent": [
+      "#fffaeb",
+      "#8f8fa3",
+      "#08080c"
+    ]
+  },
+  "fonts": [],
+  "sections": [
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "header"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "main",
+      "heading": "Blog IPTV"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "main",
+      "heading": "Blog IPTV"
+    },
+    {
+      "tag": "header",
+      "heading": "Blog IPTV"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "footer",
+      "heading": "Pronto para experimentar o melhor IPTV?"
+    }
+  ],
+  "nav": [
+    "Arplay",
+    "Home",
+    "Teste IPTV",
+    "Planos",
+    "Conteúdos",
+    "Blog",
+    "FAQ",
+    "Contato",
+    "Teste IPTV Grátis",
+    "Previous"
+  ],
+  "buttons": [
+    "Teste IPTV Grátis",
+    "Todos (11)",
+    "Filmes e Séries (3)",
+    "Tutoriais (2)",
+    "Comparativos (2)",
+    "Dicas (2)",
+    "Tecnologia (1)",
+    "Notícias (1)",
+    "Pedir Teste IPTV Grátis"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Blog IPTV"
+    },
+    {
+      "tag": "h3",
+      "text": "10 Melhores Filmes IPTV para Ver em 2026"
+    },
+    {
+      "tag": "h3",
+      "text": "Como Instalar IPTV na Smart TV em 2026"
+    },
+    {
+      "tag": "h3",
+      "text": "As Séries Mais Assistidas no IPTV em 2026"
+    },
+    {
+      "tag": "h3",
+      "text": "IPTV vs TV a Cabo: Melhor Opção em 2026"
+    },
+    {
+      "tag": "h3",
+      "text": "Velocidade de Internet Ideal para IPTV"
+    },
+    {
+      "tag": "h3",
+      "text": "Filmes Legendados e Dublados no IPTV"
+    },
+    {
+      "tag": "h2",
+      "text": "Pronto para experimentar o melhor IPTV?"
+    },
+    {
+      "tag": "h3",
+      "text": "Navegação"
+    },
+    {
+      "tag": "h3",
+      "text": "Suporte"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "keyText": [
+    "Dicas, tutoriais e as últimas notícias sobre IPTV. Aprenda a aproveitar ao máximo seu serviço.",
+    "11 artigos publicados",
+    "Descubra os 10 melhores filmes no IPTV em 2026. Lançamentos, clássicos e produções imperdíveis em HD e 4K.",
+    "Aprenda passo a passo como configurar IPTV na sua Smart TV Samsung, LG, TCL e outras marcas. Tutorial completo com imagens e dicas.",
+    "Descubra as séries que estão fazendo sucesso no IPTV. Rankings, novidades e dicas do que assistir.",
+    "Comparativo completo entre IPTV e TV a cabo tradicional. Preço, qualidade, quantidade de canais e muito mais."
+  ]
+}

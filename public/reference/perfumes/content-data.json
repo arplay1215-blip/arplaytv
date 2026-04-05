@@ -1,0 +1,146 @@
+{
+  "colors": {
+    "bg": [
+      "#ffffff",
+      "#f9f9f9",
+      "#000000",
+      "#020244",
+      "#f7f7f7"
+    ],
+    "text": [
+      "#333333",
+      "#f1f1f1",
+      "#000000"
+    ],
+    "accent": [
+      "#333333",
+      "#ffffff",
+      "#020244"
+    ]
+  },
+  "fonts": [
+    "Montserrat"
+  ],
+  "sections": [
+    {
+      "tag": "header"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "section",
+      "layout": "flex"
+    },
+    {
+      "tag": "nav"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "main",
+      "heading": "Perfumes Importados",
+      "layout": "flex"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "nav"
+    }
+  ],
+  "nav": [
+    "Época Cosmeticos Logo",
+    "Entrar",
+    "Minha Conta",
+    "Meus Pedidos",
+    "Atendimento",
+    "Acessibilidade",
+    "Ver tudo",
+    "Perfumes",
+    "Dermocosméticos",
+    "Cabelos",
+    "Maquiagem",
+    "Tratamentos"
+  ],
+  "buttons": [
+    "0Favoritos",
+    "Informe seu CEP",
+    "INFORMAR CEP",
+    "Fechar",
+    "Preço",
+    "Classificação",
+    "Concentração:",
+    "Familia Olfativa:",
+    "Marca",
+    "Vendido por"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Perfumes Importados"
+    },
+    {
+      "tag": "h2",
+      "text": "21.577 encontrados"
+    },
+    {
+      "tag": "h3",
+      "text": "Subcategorias"
+    },
+    {
+      "tag": "h3",
+      "text": "Filtros"
+    },
+    {
+      "tag": "h2",
+      "text": "Perfumes importados e nacionais na Época Cosméticos."
+    },
+    {
+      "tag": "h1",
+      "text": "Quais os tipos de concentração de perfumes?"
+    },
+    {
+      "tag": "h2",
+      "text": "Como aplicar perfume corretamente?"
+    },
+    {
+      "tag": "h3",
+      "text": "Como saber se meu perfume é autentico/original?\nTodos os perfumes vendidos no si"
+    },
+    {
+      "tag": "h2",
+      "text": "Veja AQUI as avaliações de clientes reais que tiveram uma experiência de compra "
+    }
+  ],
+  "keyText": [
+    "Informe seu CEP e descubra as melhores condições para você.",
+    "Cada perfume é uma expressão única que pode transformar seu dia a dia e deixar uma marca inesquecível. \nNavegue por nossa categoria e encontre o perfume perfeito para cada ocasião, seja uma reunião de",
+    "Como saber se meu perfume é autêntico?",
+    "em 5x de R$ 83,13 no cartão",
+    "em 7x de R$ 74,89 no cartão",
+    "em 9x de R$ 74,51 no cartão"
+  ]
+}

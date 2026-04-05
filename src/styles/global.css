@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 17% 6%;
+    --foreground: 48 100% 96%;
+    --card: 240 14% 10%;
+    --card-foreground: 48 100% 96%;
+    --muted: 240 12% 14%;
+    --muted-foreground: 240 8% 58%;
+    --primary: 45 100% 50%;
+    --primary-foreground: 240 20% 7%;
+    --accent: 38 100% 45%;
+    --accent-foreground: 240 20% 7%;
+    --border: 240 12% 18%;
+    --radius: 0.75rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .gold-gradient-text {
+    @apply bg-gradient-to-r from-[#ffc107] to-[#ff9800] bg-clip-text text-transparent;
+  }
+
+  .btn-gold {
+    @apply inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-[var(--radius)] bg-primary px-6 py-3 font-semibold text-primary-foreground transition hover:bg-accent hover:shadow-[0_0_30px_rgba(255,191,0,0.35)];
+  }
+
+  .btn-outline-light {
+    @apply inline-flex min-h-11 items-center justify-center rounded-[var(--radius)] border border-foreground/20 px-5 py-3 text-sm font-medium transition hover:border-primary hover:text-primary;
+  }
+
+  .card-premium {
+    @apply rounded-xl border border-border bg-gradient-to-br from-[#16161d] to-[#0d0d12] p-6 transition hover:border-primary/30 hover:shadow-[0_0_40px_rgba(255,191,0,0.08)];
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .touch-target {
+    @apply inline-flex min-h-11 min-w-11 items-center justify-center;
+  }
+
+  .direct-answer {
+    @apply border-l-4 border-primary bg-muted/50 py-6 pl-6 pr-4;
+  }
+}

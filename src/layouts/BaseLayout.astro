@@ -1,0 +1,109 @@
+---
+import '../styles/global.css';
+import { site } from '../config';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import WhatsAppFab from '../components/WhatsAppFab.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  ogImage?: string;
+  /** Meta keywords (complementar ao conteúdo; evite repetição excessiva) */
+  keywords?: string;
+  robots?: string;
+  /** Objetos schema.org adicionais (ex.: FAQPage) */
+  schemaExtra?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const { title, description, path, ogImage, keywords, robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', schemaExtra } = Astro.props;
+const base = (Astro.site?.href || `${site.url}/`).replace(/\/$/, '');
+const canonicalPath = path === '/' ? '' : path.replace(/\/$/, '');
+const canonical = `${base}${canonicalPath || '/'}`;
+const brand = site.name;
+const fullTitle = title.includes(brand) ? title : `${title} | ${brand}`;
+const og = ogImage || 'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=1200&h=630&fit=crop';
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: site.nameLong,
+  alternateName: site.name,
+  url: base,
+  description: site.description,
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer service',
+    availableLanguage: 'Portuguese',
+    areaServed: 'BR',
+  },
+};
+
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: site.nameLong,
+  url: base,
+  description: site.description,
+  inLanguage: 'pt-BR',
+  publisher: { '@type': 'Organization', name: site.nameLong, url: base },
+};
+
+const webPage = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: fullTitle,
+  description,
+  url: canonical,
+  isPartOf: { '@type': 'WebSite', name: site.nameLong, url: base },
+  inLanguage: 'pt-BR',
+  about: { '@type': 'Thing', name: 'IPTV e streaming de televisão por internet no Brasil' },
+};
+
+const extras = schemaExtra
+  ? Array.isArray(schemaExtra)
+    ? schemaExtra
+    : [schemaExtra]
+  : [];
+const jsonLd = JSON.stringify([organization, website, webPage, ...extras]);
+---
+
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {keywords && <meta name="keywords" content={keywords} />}
+    <meta name="robots" content={robots} />
+    <meta name="author" content={site.nameLong} />
+    <link rel="canonical" href={canonical} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.nameLong} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta property="og:locale" content="pt_BR" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={og} />
+
+    <meta name="theme-color" content="#08080c" />
+    <link rel="dns-prefetch" href="https://api.whatsapp.com" />
+    <script type="application/ld+json" set:html={jsonLd} />
+  </head>
+  <body class="min-h-screen flex flex-col overflow-x-hidden">
+    <SiteHeader />
+    <main class="flex-1 pt-20">
+      <slot />
+    </main>
+    <SiteFooter />
+    <WhatsAppFab />
+  </body>
+</html>

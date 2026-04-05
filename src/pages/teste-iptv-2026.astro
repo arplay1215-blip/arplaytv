@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase, site } from '../config';
+
+const meta = {
+  title: 'Teste IPTV 2026 grátis: avalie com a Arplay antes de assinar',
+  description:
+    'Como funciona o teste IPTV em 2026: sem cartão, com suporte no WhatsApp, medição de rede e players certos para sua TV. Passo a passo Arplay Brasil.',
+  keywords: `${keywordsBase}, teste IPTV 2026, trial IPTV Brasil, avaliação streaming`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/teste-iptv-2026" keywords={meta.keywords}>
+  <article class="section-padding container-custom max-w-3xl">
+    <header class="mb-10 pt-8">
+      <h1 class="mb-4 text-3xl font-bold md:text-4xl">Teste IPTV 2026: checklist que a Arplay usa no primeiro contato</h1>
+      <p class="text-lg text-muted-foreground">
+        Esta página complementa o <a href="/teste-iptv" class="text-primary hover:underline">fluxo principal de teste</a> com
+        foco em buscas do ano — mesma equipe, mesmo critério de qualidade.
+      </p>
+    </header>
+
+    <div class="space-y-8 text-muted-foreground">
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">O que mudou na prática</h2>
+        <p>
+          Mais aparelhos com Android TV 12+, exigência de permissões explícitas para apps e roteadores mesh em apartamentos.
+          Informar modelo exato da TV e do modem acelera o diagnóstico.
+        </p>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">O que você leva no trial</h2>
+        <ul class="list-inside list-disc space-y-2">
+          <li>Credenciais válidas por janela combinada</li>
+          <li>Indicação de player (ex.: Smarters, XCIPTV — conforme homologação Arplay)</li>
+          <li>Dicas de cabo Ethernet versus Wi-Fi 5 GHz</li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="mb-3 text-xl font-bold text-foreground">Depois do teste</h2>
+        <p>
+          Se a imagem e o zapping agradarem, migre para <a href="/planos-iptv" class="text-primary">Essencial, Casa ou Max</a>.
+          Se não, encerre sem cobrança de fidelidade nos pacotes divulgados no site.
+        </p>
+      </section>
+    </div>
+
+    <div class="mt-12 flex flex-wrap gap-4">
+      <a href="/contato" class="btn-gold">Pedir teste pelo WhatsApp</a>
+      <a href="/teste-iptv" class="btn-outline-light">Página completa do teste</a>
+    </div>
+  </article>
+</BaseLayout>

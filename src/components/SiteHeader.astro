@@ -1,0 +1,96 @@
+---
+import { navPrimary, site } from '../config';
+
+const mobileExtra = [{ label: 'FAQ', href: '/faq' }];
+const mobileLinks = [...navPrimary, ...mobileExtra];
+---
+
+<header
+  class="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/95 backdrop-blur-md"
+>
+  <nav class="container-custom flex items-center justify-between gap-4 py-4" aria-label="Principal">
+    <a href="/" class="flex shrink-0 items-center gap-2 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+      <span class="text-xl font-bold gold-gradient-text sm:text-2xl">{site.name}</span>
+    </a>
+
+    <div class="hidden items-center gap-6 lg:flex">
+      {navPrimary.map((item) => (
+        <a
+          href={item.href}
+          class:list={[
+            'touch-target px-1 text-sm font-medium text-foreground/80 transition hover:text-primary',
+            Astro.url.pathname === item.href ||
+            (item.href !== '/' && Astro.url.pathname.startsWith(item.href))
+              ? 'text-primary'
+              : '',
+          ]}
+        >
+          {item.label}
+        </a>
+      ))}
+    </div>
+
+    <div class="flex items-center gap-2">
+      <a href="/teste-iptv" class="btn-gold hidden text-sm sm:inline-flex"> Teste IPTV Grátis </a>
+      <button
+        type="button"
+        id="mobile-nav-toggle"
+        class="touch-target rounded-lg border border-border p-2 text-foreground lg:hidden"
+        aria-expanded="false"
+        aria-controls="mobile-nav-panel"
+        aria-label="Abrir menu"
+      >
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <div
+    id="mobile-nav-panel"
+    class="hidden border-b border-border bg-background lg:hidden"
+    role="dialog"
+    aria-label="Menu"
+  >
+    <div class="container-custom flex flex-col gap-1 py-4">
+      {mobileLinks.map((item) => (
+        <a
+          href={item.href}
+          class="mobile-nav-link rounded-lg px-4 py-3 text-base font-medium text-foreground/90 hover:bg-muted"
+        >
+          {item.label}
+        </a>
+      ))}
+      <a href="/teste-iptv" class="btn-gold mt-2 justify-center text-center"> Teste IPTV Grátis </a>
+    </div>
+  </div>
+</header>
+
+<script is:inline>
+  (function () {
+    var btn = document.getElementById('mobile-nav-toggle');
+    var panel = document.getElementById('mobile-nav-panel');
+    if (!btn || !panel) return;
+
+    function setOpen(open) {
+      panel.classList.toggle('hidden', !open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    }
+
+    btn.addEventListener('click', function () {
+      setOpen(panel.classList.contains('hidden'));
+    });
+
+    panel.querySelectorAll('.mobile-nav-link').forEach(function (a) {
+      a.addEventListener('click', function () {
+        setOpen(false);
+      });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setOpen(false);
+    });
+  })();
+</script>

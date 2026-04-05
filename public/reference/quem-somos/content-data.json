@@ -1,0 +1,94 @@
+{
+  "colors": {
+    "bg": [
+      "#07080d",
+      "#0e1018"
+    ],
+    "text": [
+      "#f0f0f5",
+      "#8b8fa3"
+    ],
+    "accent": [
+      "#8b8fa3",
+      "#f0f0f5",
+      "#0a0a0a"
+    ]
+  },
+  "fonts": [
+    "Sora",
+    "Arial"
+  ],
+  "sections": [
+    {
+      "tag": "header"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "main",
+      "heading": "Quem Somos"
+    },
+    {
+      "tag": "main",
+      "heading": "Quem Somos"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "footer",
+      "heading": "Navegação"
+    }
+  ],
+  "nav": [
+    "COMITÊdiretório",
+    "Home",
+    "Plataformas",
+    "Blog",
+    "Quem Somos",
+    "Contato",
+    "Top 10 IPTV"
+  ],
+  "buttons": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Quem Somos"
+    },
+    {
+      "tag": "h2",
+      "text": "Nossa História"
+    },
+    {
+      "tag": "h2",
+      "text": "Missão"
+    },
+    {
+      "tag": "h2",
+      "text": "O Que Fazemos"
+    },
+    {
+      "tag": "h2",
+      "text": "Valores"
+    },
+    {
+      "tag": "h2",
+      "text": "Metodologia"
+    },
+    {
+      "tag": "h3",
+      "text": "Navegação"
+    },
+    {
+      "tag": "h3",
+      "text": "Legal"
+    }
+  ],
+  "keyText": [
+    "O Diretório Comitê nasceu da necessidade de reunir, em um único lugar, informações confiáveis e atualizadas sobre o universo IPTV. Diante de um mercado em constante evolução e repleto de opções, perce",
+    "Nossa missão é democratizar o acesso à informação sobre IPTV, oferecendo guias práticos, comparativos detalhados e tutoriais atualizados que ajudem nossos leitores a tomar decisões informadas, indepen"
+  ]
+}

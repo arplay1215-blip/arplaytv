@@ -1,0 +1,161 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase } from '../config';
+
+const meta = {
+  title: 'Teste IPTV grátis Arplay: avalie antes de assinar',
+  description:
+    'Solicite o período de avaliação Arplay sem cartão, confira bitrate na sua rede, compatibilidade com Smart TV e suporte humano no WhatsApp. Guia de Mbps por resolução.',
+  keywords: `${keywordsBase}, teste streaming, Mbps IPTV, buffer, latência`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/teste-iptv" keywords={meta.keywords}>
+  <section class="section-padding bg-gradient-to-b from-[#111117] to-background" aria-labelledby="hero-trial">
+    <div class="container-custom grid gap-10 lg:grid-cols-2 lg:items-center">
+      <div>
+        <h1 id="hero-trial" class="mb-6 text-3xl font-bold md:text-4xl lg:text-5xl">Diagnóstico gratuito da sua experiência Arplay</h1>
+        <p class="mb-6 text-lg text-muted-foreground">
+          Antes de desembolsar, você ganha um passe temporário para medir travamentos, troca de canal e qualidade de áudio
+          no seu sofá. Sem cartão, sem letras miúdas: se não gostar, encerra e pronto.
+        </p>
+        <div class="rounded-xl border border-primary/30 bg-primary/5 p-6">
+          <h3 class="mb-4 font-bold text-primary">O kit de boas-vindas inclui</h3>
+          <ul class="list-inside list-disc space-y-2 text-sm text-muted-foreground">
+            <li>Credenciais válidas por janela definida com o atendente</li>
+            <li>PDF ou mensagem com passo a passo do player certo para seu modelo</li>
+            <li>Canal direto com especialistas enquanto o cronômetro do teste roda</li>
+          </ul>
+        </div>
+        <a href="/contato" class="btn-gold mt-8">Falar com a Arplay no WhatsApp</a>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=600&fit=crop"
+        alt="Configuração de aplicativo IPTV em smartphone"
+        class="max-h-[380px] w-full rounded-xl object-cover"
+        width="800"
+        height="600"
+        loading="eager"
+      />
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#ffbf00]/10" aria-labelledby="how-trial">
+    <div class="container-custom">
+      <h2 id="how-trial" class="mb-12 text-center text-3xl font-bold">Como liberamos seu trial em quatro passos</h2>
+      <ol class="grid gap-6 md:grid-cols-4">
+        {[
+          ['Toque no WhatsApp', 'Use o botão flutuante ou a página Contato — chega direto no time Arplay.'],
+          ['Contexto do lar', 'Fale marcas de TV, stick/box e velocidade contratada da internet.'],
+          ['Entrega das chaves', 'Login, senha ou URL segura chegam na conversa em poucos minutos.'],
+          ['Primeira sessão guiada', 'Instale, faça o primeiro zapping e relate qualquer anomalia na hora.'],
+        ].map(([t, d], i) => (
+          <li class="card-premium text-center">
+            <span class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary font-bold text-primary-foreground">{i + 1}</span>
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#111117]" aria-labelledby="net-req">
+    <div class="container-custom">
+      <h2 id="net-req" class="mb-4 text-center text-3xl font-bold">Quanto de internet para cada resolução?</h2>
+      <p class="mx-auto mb-12 max-w-2xl text-center text-muted-foreground">
+        Números abaixo são referência para fluxo contínuo; latência e perda de pacote importam tanto quanto o Mbps
+        máximo do plano.
+      </p>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          ['480p (SD)', 'Links mais modestos ainda entregam imagem aceitável em telas pequenas.'],
+          ['720p (HD)', 'Sweet spot para quem tem fibra entrada ou 4G estável fixo.'],
+          ['1080p (Full HD)', 'Recomendado para TVs médias; cabo Ethernet elimina queda de frames.'],
+          ['2160p (4K)', 'Topo de linha — só faz sentido com TV compatível e franquia folgada.'],
+        ].map(([t, d]) => (
+          <article class="card-premium">
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-background" aria-labelledby="compat">
+    <div class="container-custom">
+      <h2 id="compat" class="mb-12 text-center text-3xl font-bold">Hardware que costuma aprovar o teste</h2>
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {[
+          ['Smart TV recente', 'SO atualizado reduz bloqueio de apps e melhora decodificação HEVC.'],
+          ['Fire TV ou Box Android', 'Transformam monitor com HDMI em centro de entretenimento completo.'],
+          ['Smartphones Android', 'Ótimos para validar login fora de casa usando 4G/5G.'],
+          ['iPhone / iPad', 'Quando há player homologado, a experiência espelha a da TV.'],
+          ['PC ou Mac', 'Útil para quem prefere fone de ouvido e multitarefa enquanto assiste.'],
+        ].map(([t, d]) => (
+          <article class="card-premium">
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+      <p class="mt-8 text-center text-muted-foreground">
+        Aprofunde em <a href="/faq" class="text-primary hover:underline">perguntas frequentes Arplay</a> ou compare pacotes em{' '}
+        <a href="/planos-iptv" class="text-primary hover:underline">Planos</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#08080c]" aria-labelledby="problems">
+    <div class="container-custom">
+      <h2 id="problems" class="mb-12 text-center text-3xl font-bold">Sintomas comuns — e o que tentar antes do chamado</h2>
+      <div class="mx-auto max-w-3xl space-y-4">
+        {[
+          ['Imagem congela a cada poucos segundos', 'Pause outros downloads, aproxime o roteador ou plugue cabo na TV.'],
+          ['Mensagem de usuário inválido', 'Copie e cole credenciais com cuidado; senhas podem expirar ao fim do trial.'],
+          ['App fecha sozinho após update', 'Limpe cache, reinstale build estável indicada pelo suporte Arplay.'],
+          ['Grade carrega mas some em segundos', 'Cheque relógio automático do aparelho e fuso horário do Brasil.'],
+        ].map(([t, d]) => (
+          <article class="rounded-lg border border-border bg-card p-5">
+            <h3 class="mb-2 font-bold text-primary">{t}</h3>
+            <p class="text-sm text-muted-foreground">{d}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-[#1a1a23]" aria-labelledby="doubts-trial">
+    <div class="container-custom max-w-3xl">
+      <h2 id="doubts-trial" class="mb-10 text-center text-3xl font-bold">Perguntas rápidas sobre o trial</h2>
+      <div class="space-y-3">
+        {[
+          ['Duração típica?', 'Combinamos na conversa; o foco é dar tempo real de uso, não minutos simbólicos.'],
+          ['Cartão de crédito?', 'Não exigimos para liberar o teste Arplay.'],
+          ['Recebo lista M3U?', 'Depende do método acordado; o suporte indica o formato ideal.'],
+          ['Consigo ver o mesmo pacote pago?', 'Sim, a ideia é espelhar a experiência real pós-conversão.'],
+          ['Posso logar em dois aparelhos?', 'Alinhe com o atendente para não estourar limite simultâneo.'],
+          ['E quando acaba?', 'Credenciais param até você migrar para Essencial, Casa ou Max.'],
+          ['App oficial?', 'Indicamos builds testados pela equipe, evitando APKs de terceiros duvidosos.'],
+          ['Internet 4G rural funciona?', 'Pode, mas oscilação alta atrapalha — fibra ou cabo costumam vencer.'],
+          ['Wi-Fi compartilhado com vizinho?', 'Não recomendado: largura efetiva cai e o player sofre.'],
+          ['Travou na estreia do filme?', 'Chame o WhatsApp com print e horário — correlacionamos com logs.'],
+        ].map(([q, a]) => (
+          <details class="rounded-lg border border-border bg-background p-4">
+            <summary class="cursor-pointer font-semibold">{q}</summary>
+            <p class="mt-2 text-sm text-muted-foreground">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-gradient-to-t from-[#ffbf00]/15 to-background text-center" aria-labelledby="ready-trial">
+    <div class="container-custom">
+      <h2 id="ready-trial" class="mb-6 text-3xl font-bold">Bora medir sua rede com a Arplay?</h2>
+      <p class="mx-auto mb-8 max-w-lg text-muted-foreground">Um clique no WhatsApp separa você do primeiro play.</p>
+      <a href="/contato" class="btn-gold">Pedir avaliação gratuita</a>
+    </div>
+  </section>
+</BaseLayout>

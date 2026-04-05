@@ -1,0 +1,17 @@
+{
+  "name": "arplaytv",
+  "displayName": "Arplay",
+  "slug": "arplaytv",
+  "createdAt": "2026-04-05T11:01:45.993Z",
+  "status": "prepared",
+  "referencePages": [
+    "page-1",
+    "teste-iptv",
+    "planos-iptv",
+    "conteudos",
+    "blog",
+    "faq",
+    "contato"
+  ],
+  "remoteUrl": "https://github.com/arplay1215-blip/arplaytv.git"
+}

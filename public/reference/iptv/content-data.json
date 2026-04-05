@@ -1,0 +1,126 @@
+{
+  "colors": {
+    "bg": [
+      "#ffffff",
+      "#f1f5f9",
+      "#0a5adb",
+      "#0f1729"
+    ],
+    "text": [
+      "#0f1729",
+      "#ffffff"
+    ],
+    "accent": [
+      "#ffffff",
+      "#48566a",
+      "#0a5adb"
+    ]
+  },
+  "fonts": [],
+  "sections": [
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "header"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "nav"
+    },
+    {
+      "tag": "main",
+      "heading": "O que é IPTV e Como Funciona?"
+    },
+    {
+      "tag": "section",
+      "heading": "O que é IPTV e Como Funciona?"
+    },
+    {
+      "tag": "section",
+      "heading": "Resposta Rápida: O que é IPTV?"
+    },
+    {
+      "tag": "footer",
+      "heading": "Desacelerasp"
+    }
+  ],
+  "nav": [
+    "Desacelerasp",
+    "Início",
+    "IPTV",
+    "Teste IPTV",
+    "Planos",
+    "Conteúdos",
+    "Aplicativos",
+    "FAQ",
+    "Contato",
+    "Teste IPTV Grátis"
+  ],
+  "buttons": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "O que é IPTV e Como Funciona?"
+    },
+    {
+      "tag": "h2",
+      "text": "Resposta Rápida: O que é IPTV?"
+    },
+    {
+      "tag": "h2",
+      "text": "Como o IPTV Funciona na Prática"
+    },
+    {
+      "tag": "h3",
+      "text": "Transmissão via Internet"
+    },
+    {
+      "tag": "h3",
+      "text": "Servidor Dedicado"
+    },
+    {
+      "tag": "h3",
+      "text": "Aplicativo Reprodutor"
+    },
+    {
+      "tag": "h2",
+      "text": "Vantagens do IPTV sobre TV Tradicional"
+    },
+    {
+      "tag": "h3",
+      "text": "Flexibilidade Total"
+    },
+    {
+      "tag": "h3",
+      "text": "Qualidade Superior"
+    },
+    {
+      "tag": "h3",
+      "text": "Serviço Licenciado"
+    },
+    {
+      "tag": "h3",
+      "text": "Suporte Dedicado"
+    },
+    {
+      "tag": "h2",
+      "text": "Por que Escolher a Desacelerasp?"
+    },
+    {
+      "tag": "h2",
+      "text": "Experimente IPTV de Verdade"
+    },
+    {
+      "tag": "h3",
+      "text": "Desacelerasp"
+    }
+  ],
+  "keyText": [
+    "IPTV (Internet Protocol Television) é a tecnologia que permite assistir conteúdos de televisão através da internet, substituindo a TV a cabo ou via satélite com qualidade superior, mais flexibilidade ",
+    "IPTV é um sistema de distribuição de conteúdo televisivo pela internet. Em vez de receber sinais por antena, cabo ou satélite, o conteúdo é transmitido em pacotes de dados pela sua conexão de internet"
+  ]
+}

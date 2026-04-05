@@ -1,0 +1,110 @@
+{
+  "colors": {
+    "bg": [
+      "#ffffff",
+      "#f1f5f9",
+      "#12823b",
+      "#0f1729"
+    ],
+    "text": [
+      "#0f1729",
+      "#48566a",
+      "#ffffff"
+    ],
+    "accent": [
+      "#ffffff",
+      "#48566a",
+      "#0a5adb"
+    ]
+  },
+  "fonts": [],
+  "sections": [
+    {
+      "tag": "section"
+    },
+    {
+      "tag": "header"
+    },
+    {
+      "tag": "nav",
+      "layout": "flex"
+    },
+    {
+      "tag": "nav"
+    },
+    {
+      "tag": "main",
+      "heading": "Perguntas Frequentes sobre IPTV"
+    },
+    {
+      "tag": "section",
+      "heading": "Perguntas Frequentes sobre IPTV"
+    },
+    {
+      "tag": "section",
+      "heading": "Resumo para Quem Tem Pressa"
+    },
+    {
+      "tag": "section",
+      "heading": "Todas as Perguntas"
+    },
+    {
+      "tag": "section",
+      "heading": "Glossário IPTV"
+    },
+    {
+      "tag": "section",
+      "heading": "Ainda Tem Dúvidas?"
+    },
+    {
+      "tag": "footer",
+      "heading": "Desacelerasp"
+    }
+  ],
+  "nav": [
+    "Desacelerasp",
+    "Início",
+    "IPTV",
+    "Teste IPTV",
+    "Planos",
+    "Conteúdos",
+    "Aplicativos",
+    "FAQ",
+    "Contato",
+    "Teste IPTV Grátis"
+  ],
+  "buttons": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Perguntas Frequentes sobre IPTV"
+    },
+    {
+      "tag": "h2",
+      "text": "Resumo para Quem Tem Pressa"
+    },
+    {
+      "tag": "h2",
+      "text": "Todas as Perguntas"
+    },
+    {
+      "tag": "h2",
+      "text": "Glossário IPTV"
+    },
+    {
+      "tag": "h2",
+      "text": "Ainda Tem Dúvidas?"
+    },
+    {
+      "tag": "h3",
+      "text": "Desacelerasp"
+    }
+  ],
+  "keyText": [
+    "Encontre respostas para as dúvidas mais comuns sobre nosso serviço IPTV, funcionamento, planos e compatibilidade.",
+    "Fale diretamente com nossa equipe via WhatsApp. Estamos prontos para ajudar.",
+    "Serviço IPTV licenciado com qualidade premium. Assista seus conteúdos favoritos com estabilidade e suporte dedicado.",
+    "Atendimento rápido via WhatsApp. Tire suas dúvidas ou solicite um teste gratuito.",
+    "© 2026 Desacelerasp. Todos os direitos reservados."
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://arplaytv.vercel.app/</loc><changefreq>weekly</changefreq><priority>1</priority></url>
+  <url><loc>https://arplaytv.vercel.app/teste-iptv/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://arplaytv.vercel.app/teste-iptv-2026/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://arplaytv.vercel.app/iptv-2026/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://arplaytv.vercel.app/planos-iptv/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://arplaytv.vercel.app/conteudos/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arplaytv.vercel.app/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arplaytv.vercel.app/faq/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://arplaytv.vercel.app/contato/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://arplaytv.vercel.app/iptv-xciptv/</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://arplaytv.vercel.app/iptv-smarters-pro/</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://arplaytv.vercel.app/assist-plus/</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://arplaytv.vercel.app/hd-player/</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://arplaytv.vercel.app/configurar-iptv-smart-tv/</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://arplaytv.vercel.app/politica-de-privacidade/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://arplaytv.vercel.app/termos-de-uso/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

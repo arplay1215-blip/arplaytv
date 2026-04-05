@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site, keywordsBase } from '../config';
+
+const meta = {
+  title: 'Termos de uso Arplay',
+  description:
+    'Regras gerais de uso do site e contratação do serviço Arplay. Texto original para diferenciação e clareza junto aos buscadores.',
+  keywords: `${keywordsBase}, termos IPTV, uso do serviço Arplay`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/termos-de-uso" keywords={meta.keywords}>
+  <article class="section-padding container-custom prose prose-invert max-w-3xl prose-headings:text-foreground prose-p:text-muted-foreground prose-a:text-primary">
+    <h1>Termos de uso</h1>
+    <p>
+      Ao continuar navegando ou contratar via WhatsApp, você declara ter lido estes termos da marca <strong>Arplay</strong>{' '}
+      ({site.url}).
+    </p>
+    <h2>Site informativo</h2>
+    <p>
+      O conteúdo publicado tem caráter educativo e comercial. Especificações técnicas finais (número de telas, valores,
+      promoções) são confirmadas diretamente com o atendimento humano.
+    </p>
+    <h2>Uso responsável</h2>
+    <p>
+      Compromete-se a utilizar login apenas nos limites do plano contratado, sem revenda não autorizada nem compartilhamento
+      que viole as regras acordadas na conversa com a equipe.
+    </p>
+    <h2>Limitação</h2>
+    <p>
+      A disponibilidade do streaming depende de fatores externos (internet, energia, atualizações de apps). A Arplay
+      busca SLA honesto, mas não garante funcionamento em cenários fora do controle razoável.
+    </p>
+    <p>
+      <a href="/politica-de-privacidade">Política de privacidade</a> · <a href="/contato">Contato</a>
+    </p>
+  </article>
+</BaseLayout>

@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { keywordsBase, site } from '../config';
+
+const meta = {
+  title: 'IPTV 2026 no Brasil: tendências, internet e streaming com a Arplay',
+  description:
+    'O que esperar de IPTV em 2026: TVs mais rápidas, apps estáveis, fibra doméstica e teste antes de assinar. Guia Arplay com foco em experiência real no Brasil.',
+  keywords: `${keywordsBase}, IPTV 2026, streaming Brasil, fibra óptica TV`,
+};
+---
+
+<BaseLayout title={meta.title} description={meta.description} path="/iptv-2026" keywords={meta.keywords}>
+  <article class="section-padding container-custom max-w-3xl">
+    <header class="mb-10 pt-8">
+      <h1 class="mb-4 text-3xl font-bold md:text-4xl">IPTV em 2026: panorama para quem quer cortar a corda com segurança</h1>
+      <p class="text-lg text-muted-foreground">
+        O ano reforça três eixos: <strong>internet estável</strong>, <strong>players homologados</strong> e{' '}
+        <strong>suporte humano</strong>. A Arplay trabalha nesses pilares para quem busca TV por IP sem surpresa na conta
+        ou na imagem.
+      </p>
+    </header>
+
+    <section class="prose prose-invert max-w-none prose-headings:text-foreground prose-p:text-muted-foreground prose-li:text-muted-foreground prose-strong:text-foreground">
+      <h2>1. Hardware e sistemas</h2>
+      <p>
+        Smart TVs de 2025–2026 chegam com mais RAM para apps, melhor decodificação HEVC e Wi-Fi 6 em modelos médios.
+        Isso reduz travamentos em grade ao vivo — desde que o roteador acompanhe e o sinal chegue forte na sala.
+      </p>
+
+      <h2>2. Banda larga e resolução</h2>
+      <p>
+        4K deixou de ser luxo, mas ainda exige Mbps reais e baixo jitter. Em 2026, quem mede só o “mega contratado”
+        perde de quem testa no horário do jogo. Por isso a Arplay insiste no{' '}
+        <a href="/teste-iptv" class="text-primary">período de avaliação</a> antes de fechar plano.
+      </p>
+
+      <h2>3. Privacidade e apps</h2>
+      <p>
+        Baixe players apenas de lojas oficiais ou links enviados pelo suporte. APKs de terceiros são vetor comum de
+        golpe e coleta indevida de dados.
+      </p>
+
+      <h2>4. Por que falar com a Arplay</h2>
+      <p>
+        Em vez de lista genérica da internet, você recebe credenciais e orientação alinhadas ao seu aparelho — Samsung,
+        LG, Android TV, Fire Stick ou TV Box. Veja também o guia{' '}
+        <a href="/configurar-iptv-smart-tv" class="text-primary">configurar IPTV na Smart TV</a>.
+      </p>
+    </section>
+
+    <div class="mt-12 flex flex-wrap gap-4">
+      <a href="/teste-iptv-2026" class="btn-gold">Teste IPTV 2026</a>
+      <a href={site.whatsapp} class="btn-outline-light" target="_blank" rel="noopener noreferrer">WhatsApp Arplay</a>
+    </div>
+  </article>
+</BaseLayout>
